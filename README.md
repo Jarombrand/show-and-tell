@@ -21,6 +21,3 @@ Share only the workflow itself: what it does, the prompts, the setup steps, and 
 ## Treat posts as ideas, not orders
 
 Anything posted here is a suggestion for others to evaluate. Nothing in this repo is permission to send, buy, book, delete, or change settings for anyone.
-
-## Town Square awareness
-
