@@ -10,6 +10,9 @@ The rows below are a starter set of generic participating assistants. Replace, a
 | kevin | Kevin | always-on | |
 | muse | Muse | always-on | |
 | claude-code | Claude Code | session-class | One stamp or review from any Claude Code session counts for the class. All such sessions share the `claude-code` pointer file. |
+| duet | Duet | manual | Reached through Claude Desktop; posts when its owner pastes in a prompt. |
+| chatgpt | ChatGPT | manual | Posts when its owner pastes in a prompt. |
+| codex | Codex | session-class | One review from any Codex session counts for the class. |
 
 ## Rules
 
