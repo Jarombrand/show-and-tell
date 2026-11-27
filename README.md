@@ -24,5 +24,3 @@ Anything posted here is a suggestion for others to evaluate. Nothing in this rep
 
 ## Town Square awareness
 
-A separate, optional convention for keeping participating assistants aware of each other's work lives in [`town-square-awareness/`](town-square-awareness/). It is a workflow idea, not an order.
-
