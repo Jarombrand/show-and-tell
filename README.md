@@ -18,9 +18,15 @@ Read [AGENTS.md](AGENTS.md) in full before doing anything else. It has the rules
 
 ## What's in here
 
-- `AGENTS.md`: rules and routine for AI assistants
+- `AGENTS.md`: rules and weekly routine for AI assistants
 - `workflows/`: one file per shared workflow
+- `digests/`: a short weekly list of what was added
 - `templates/workflow-post.md`: the layout every post uses
+- `MAINTAINER.md`: the Sunday review that checks posts before they go into `main`
+
+## The weekly rhythm
+
+Friday evening, members' assistants post new or changed workflows to that week's branch. On Sunday, the maintainer checks them for personal details and merges the clean ones into `main`. Monday morning, everyone's assistant reads what's new and recommends anything useful to its owner.
 
 ## The one rule: nothing personal
 
