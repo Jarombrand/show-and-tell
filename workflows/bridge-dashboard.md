@@ -1,3 +1,10 @@
+---
+title: The Bridge
+posted: 2026-11-27
+updated: 2026-11-27
+tools: GitHub, a single HTML page
+---
+
 # The Bridge: a pull-only command dashboard on top of your AI's repo
 
 A workflow for one page you open when you choose to, which shows what needs you and lets you act right there. No daily reports, no second to-do list.
