@@ -29,16 +29,18 @@ It's built. It has:
 
 ## How it feels like an app
 
-An iPhone can save a web page as an app, so there's no App Store and nothing to install. Kids tap an icon and it opens. They don't have to remember a website or keep a tab open.
+I'm using something iPhones already do: they can save a web page to the Home Screen as an app. There's no App Store and nothing to install. My kids tap an icon and it opens, so they never have to go to a website.
 
-To set it up on each kid's iPhone:
+I've designed it with that in mind from the start. It should feel like a regular iPhone app, so it fits the phone's screen and has big, easy buttons.
+
+Here's how to do it on each kid's iPhone:
 
 1. Open their private link in Safari.
 2. Tap Share. If you don't see it, tap the page menu button first.
 3. Scroll down and tap **Add to Home Screen**.
 4. Turn on **Open as Web App**, give it a name they'll like, and tap **Add**.
 
-The page is designed for this. It fits a phone screen and has big buttons, so it doesn't feel like a website. Apple's guide has [the full steps](https://support.apple.com/guide/iphone/open-as-web-app-iphea86e5236/ios).
+Apple's guide has [the full steps](https://support.apple.com/guide/iphone/open-as-web-app-iphea86e5236/ios).
 
 ## How it's made
 
