@@ -5,7 +5,7 @@ updated: 2026-12-22
 shared_by: Jarom
 status: using it regularly
 sharing: recipe
-tools: Dropbox mobile app, any AI that can read and move Dropbox files
+tools: Dropbox mobile app, any AI that can read and move Dropbox files, Grok Bot for phone calls (optional)
 ---
 
 # Scan paper, and let an AI name and file it
@@ -32,6 +32,7 @@ First ask me these, one at a time:
 - Which folders do I already use for documents?
 - Where should you show me your suggestions: here in chat, or in a spreadsheet?
 - Are there documents you should never open?
+- Can any of my assistants make phone calls, and would I want one to?
 
 Then ask if I want it as is, tailored to me, or only as inspiration for my own version, and tell me which you'd pick. If I choose tailored, suggest what to remove, change or add based on what I use, and let me decide on each one.
 
@@ -109,7 +110,16 @@ key | title | doc_date | scanned_at | view_link | current_name | suggested_name 
 
 ### Phone calls
 
-If a call would settle something, the assistant can offer to make it, but only if it's able to and only after you say yes to that call. Otherwise it gives you the number and what to say.
+Some papers are settled fastest with a phone call, such as a wrong bill. I use Grok Bot for these, because it can make the call itself. Not every assistant can, so ask yours first. Here's how it works:
+
+1. When a call would settle something, the assistant offers it next to the scan: who it would call, the number, and what it would ask.
+2. I choose "Yes, make the call" or "I'll call myself".
+3. If I say yes, it checks with me once more right before it calls. It only calls during business hours.
+4. Afterward, it writes down what happened next to the scan.
+
+A yes covers that one call only. If a different assistant handles your scans, have it pass the call to the one that can make it, with the number, the reason, and what it may and may not share or agree to.
+
+**If none of your assistants can make calls,** have yours give you the number, what to say and any reference number from the letter, and add the call to your to-do list.
 
 ### When to stop approving
 
@@ -129,3 +139,4 @@ After about 30 scans in a row with no fixes, let it file receipts on its own. Ke
 
 - 2026-12-22: First posted.
 - 2026-12-22: Added a setup prompt and the exact details, so it can be rebuilt.
+- 2026-12-22: Explained how phone calls work, and that I use Grok Bot to make them.
