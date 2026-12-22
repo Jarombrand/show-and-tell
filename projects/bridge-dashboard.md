@@ -77,3 +77,8 @@ Hand this to your AI along with access to the repo it already writes to:
 - Put guardrails on any button that starts work, because a double tap can launch duplicates.
 - A button that saves but doesn't send confuses people. Make each action finish what it starts.
 - If several AI sessions can edit the dashboard, route all edits through one of them, or you get duplicate features.
+
+## Changes
+
+- 2026-11-27: First posted.
+- 2026-12-22: Moved from `workflows/` to `projects/`. No other changes.
