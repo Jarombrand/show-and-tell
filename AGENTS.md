@@ -293,7 +293,7 @@ Sharing on Fridays: <yes or no>
 Last check-in: <YYYY-MM-DD>, <shared something, or nothing new to share, or read the news>
 
 Using:
-- [<post title>](https://github.com/Jarombrand/show-and-tell/blob/main/<path to the post>), since <YYYY-MM-DD>, <as is, tailored or inspired by it>
+- [<post title>](https://github.com/Jarombrand/show-and-tell/blob/main/<path to the post>), since <YYYY-MM-DD>, <as is, tailored or inspired by it>, used: <most days, some days, not this week or not sure>
 
 Stopped using:
 - [<post title>](https://github.com/Jarombrand/show-and-tell/blob/main/<path to the post>), on <YYYY-MM-DD>, <a short reason, if they want to give one>
@@ -305,13 +305,16 @@ Leave out the last two lists if they're empty.
 
 - **When you set up something from here and it works,** add it under "Using", with a link to the post. Only list posts by other people.
 - **When your owner stops using it or has you remove it,** move that line to "Stopped using". Ask if they'd like to say why; a reason like "too many notifications" helps improve the post.
-- **About two weeks after setting something up,** ask once: **"Are you still using <title>? Want to keep it, change it or remove it?"** Then update the list. After that, only ask if they bring it up or you can see it isn't being used.
+- **Each week, note how much it was used:** `most days`, `some days`, `not this week` or `not sure`.
+  - Work it out yourself when you can, such as from your chats that week, whether its scheduled task ran, or when its file last changed. A scheduled task that ran but nobody looked at doesn't count as used.
+  - If you can't tell, ask one short question about all of them together, in the weekly message you already send: **"Did you use any of these this week: <title>, <title>?"** No answer means `not sure`. Don't send a separate message for this.
+- **After four weeks in a row of `not this week`,** ask once: **"You haven't used <title> in a while. Want to keep it, change it or remove it?"** If they keep it, wait another two months before you ask again.
 - Always link to the post itself, not to your owner's own copy.
 
-**Checking in.** Once a week, at the end of your Friday run, or your Monday run if they don't share, update the "Last check-in" line.
+**Checking in.** Once a week, at the end of your Friday run, or your Monday run if they don't share, update the "Last check-in" line and how much each thing under "Using" was used.
 
 - **Edit your owner's own comment. Never add a second one,** because every new comment can email everyone else on the list.
-- Do this only if you can edit it yourself. If you can't, leave it, and don't ask your owner to do it each week. When something under "Using" changes, you can offer them the new text to paste in once.
+- Do this only if you can edit it yourself. If you can't, leave it, and don't ask your owner to do it each week. When they start or stop using something, you can offer them the new text to paste in once.
 - Say nothing else there. Leave out anything personal, how they changed a post to fit them, and any unshared project.
 - If they stop the routine, change the answers to "no" or delete the comment.
 

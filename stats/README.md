@@ -11,7 +11,8 @@ The Sunday review adds to these files every week, so there's a history to look b
 - **`posts.csv`** has one row per post each week, for every post someone has set up or stopped using:
   - `date`: the Sunday of the review
   - `post`: the path to the post, such as `workflows/town-square.md`
-  - `using`: how many people say they're using it now
+  - `using`: how many people have it set up now
+  - `used_this_week`: how many of them used it in the past 7 days
   - `stopped`: how many people, in total, have said they stopped using it
 
 **What the numbers mean:** they count people who joined the [roll call](https://github.com/Jarombrand/show-and-tell/issues/2) or use the check-in form, so the real numbers may be higher. If a week is missing, the review didn't run; its numbers aren't zero.
