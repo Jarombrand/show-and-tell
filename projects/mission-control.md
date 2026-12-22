@@ -12,7 +12,7 @@ tools: Claude artifacts, Google Sheets, Google Calendar
 
 ## What it is
 
-A personal dashboard, mostly used on a phone, that shows what needs attention across several AI assistants, a to-do list and a calendar. Finishing tasks earns points.
+A personal dashboard that lives on my iPhone like a regular app. It shows what needs attention across several AI assistants, a to-do list and a calendar. Finishing tasks earns points.
 
 ## Why I'm making it
 
@@ -39,6 +39,19 @@ It's in daily use. It has:
 
 **Next:** sending messages straight to a chosen Claude Code session.
 
+## How it feels like an app
+
+It's really a web page, but I open it from an icon on my Home Screen. iPhones can save a web page as an app, so there's no App Store and nothing to install. I designed it for the phone first, with buttons along the bottom like other apps.
+
+Here's how to do it with a page of your own:
+
+1. Open the page's link in Safari, and sign in if it asks.
+2. Tap Share. If you don't see it, tap the page menu button first.
+3. Scroll down and tap **Add to Home Screen**.
+4. Turn on **Open as Web App**, give it a name, and tap **Add**.
+
+Apple's guide has [the full steps](https://support.apple.com/guide/iphone/open-as-web-app-iphea86e5236/ios). My [chore and homework game](chore-and-homework-game.md) works the same way.
+
 ## How it's made
 
 It's one HTML page, made as a Claude artifact, that reads and writes a Google Sheet. The assistants write to the same Sheet and never touch the page. Changes show on screen right away and save in the background.
@@ -52,3 +65,4 @@ Yes, especially ideas for keeping it calm as more gets added.
 ## Changes
 
 - 2026-12-22: First posted.
+- 2026-12-22: Explained how it opens like an app on an iPhone.
