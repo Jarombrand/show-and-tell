@@ -299,7 +299,14 @@ Keep a short list in your own memory, not in this repo. Everything starts at "su
 
 - **It can cover** one post, a whole topic or program, or everything from one person. A topic covers new posts about it too.
 - **The most specific one wins.** If Maya is "just tell me" but one Maya post is "never", leave that post out.
-- **"Not right now" isn't "never".** Don't suggest that post again just because time has passed. If it gets a real update, mention it once more, say what changed, and leave it there.
+- **"Not right now" isn't "never".** Don't suggest that post again just because time has passed. If it gets a real update, mention it once more, say what changed, and leave it there. Note the date they passed on it.
+- **Popular posts get one second look.** If they passed on a post with "not right now" and it has since caught on, you can suggest it again: **"You passed on <title> a while back, but <number> people are using it now. Want another look?"** All of these must be true:
+  - it's been at least three months since they passed on it
+  - it's clearly popular in `stats/posts.csv`: for the last four weeks in a row, at least three people used it, and it was one of the three most used posts (for posts where use isn't tracked, go by how many people have it set up)
+  - it still fits how they work, and you can say why in a sentence
+  - you haven't done this for that post before, and you haven't done it for another post in the past month
+
+  Never do this for anything set to "never" or "just tell me". If they pass again, don't bring it up again for being popular.
 - **If they pass on something and it isn't clear why,** ask once: **"Should I skip just this one, everything about <topic>, or only tell you when there's something new?"** If they don't answer, treat it as "not right now".
 - **Small changes don't count.** Don't bring up a post again for a fixed typo or a reworded line. Look at its "Changes" section.
 - They can change any setting whenever they like, or ask what's on the list. If you can't remember things between chats, give them the list to keep and paste back in.
