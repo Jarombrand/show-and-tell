@@ -43,7 +43,7 @@ When it's ready, test it with me: give the chief of staff one request that belon
 2. Write each bot a one-page description with four parts: what it does, what it doesn't do, who handles that instead, and what always needs your yes.
 3. Give each bot only the accounts its job needs.
 4. Give recurring work a set time, such as a weekday morning brief, a weekly market watch or a Saturday home maintenance list.
-5. Put the pages somewhere every bot can read, such as a [shared memory repo](shared-ai-memory.md).
+5. Put the pages somewhere every bot can read, such as a [Town Square library](town-square.md).
 
 ## The details
 
