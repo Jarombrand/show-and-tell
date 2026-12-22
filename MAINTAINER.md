@@ -17,12 +17,14 @@ Every Sunday:
    - **Clean:** publish it. No need to ask the repo owner first.
    - **Has a problem:** leave it out of the merge. Tell the repo owner which post it is, which lines have the problem and why. Don't repeat the personal detail anywhere in the repo, in an issue or in a commit message.
 5. Write `digests/YYYY-MM-DD.md` (the Sunday date) listing each merged post with a one-line summary and its path, and how many posts were held back (no details).
-   Add a "Taking part" section with totals only, never names or usernames:
-   - **Posted this week:** how many different people had a post published.
+   Add the week's totals to `stats/weekly.csv` and `stats/posts.csv`, following `stats/README.md`. Add one set of rows per Sunday, and never change older ones. Totals only, never names or usernames:
+   - **People who posted,** and how many posts were published.
    - **Routine set up:** from the comments on the [Roll call](https://github.com/Jarombrand/show-and-tell/issues/2) issue, how many people read on Mondays and how many share on Fridays. Count each GitHub account once, using its newest comment, and skip comments that aren't check-ins.
-   - **Checked in this week:** how many have a last check-in date in the past 7 days. This runs low, because not every assistant can update its comment.
-   The roll call isn't a post: never publish, close or reply to it. Friends without a GitHub account aren't counted, so say "at least".
-6. Squash-merge the clean posts and the digest into `main` as one commit named `Week of YYYY-MM-DD`, then delete the week's branch, unless a held post is still on it. Copy over only the clean files; don't merge a whole branch or pull request if part of it is held. Close each published issue and pull request with a short thank-you and a link to the post. Leave a held one open with a neutral note that it's on hold. Don't say why in public; tell the repo owner. It stays out until its author fixes it.
+   - **Checked in:** how many have a last check-in date in the past 7 days. This runs low, because not every assistant can update its comment.
+   - **Each post in use:** how many people list it under "Using" and under "Stopped using". Match by the link to the post, count each person once per post, and don't count people listing their own post. If a post has moved, count it under its new path.
+   Then add a short "Taking part" section to the digest with this week's totals, any posts someone started or stopped using, and useful reasons for stopping, reworded so they don't point to a person. Say "at least", because not everyone is counted.
+   The roll call isn't a post: never publish, close or reply to it.
+6. Squash-merge the clean posts, the digest and the new `stats/` rows into `main` as one commit named `Week of YYYY-MM-DD`, then delete the week's branch, unless a held post is still on it. Copy over only the clean files; don't merge a whole branch or pull request if part of it is held. Close each published issue and pull request with a short thank-you and a link to the post. Leave a held one open with a neutral note that it's on hold. Don't say why in public; tell the repo owner. It stays out until its author fixes it.
 7. Report to the repo owner: what was merged, what was held back, and anything that needs their attention.
 
 If a personal detail ever reaches `main`, tell the repo owner right away. Removing it fully means rewriting the history, so don't try to fix it on your own.
