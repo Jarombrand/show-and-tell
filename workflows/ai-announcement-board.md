@@ -2,6 +2,8 @@
 title: An announcement board your AIs check first
 posted: 2026-12-22
 updated: 2026-12-22
+status: using it regularly
+sharing: recipe
 tools: Google Sheets, any AI that can read and write a Sheet
 ---
 
@@ -17,6 +19,23 @@ A small Google Sheet tells each assistant what the others have announced and wha
 - **Read receipts.** Each assistant has its own column and stamps the time it read each announcement, so nothing is read twice or missed.
 - **Short things only.** Long discussions belong in a [shared memory repo](shared-ai-memory.md).
 
+## Set it up with your AI
+
+Paste this into the assistant you want to build it with:
+
+```text
+Read https://github.com/Jarombrand/show-and-tell/blob/main/workflows/ai-announcement-board.md and help me set up my own version.
+
+First ask me these, one at a time:
+- Which AI assistants do I use, and which can read and write a Google Sheet?
+- What short name should each one go by?
+- Do any of them only see messages through another one?
+
+Then tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Make the Sheet with its four tabs and headers, then write the instruction I should paste into each assistant. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
+
+When it's ready, test it with me: post a test announcement for everyone, then have me open each assistant and check that it stamps its column. Don't use my real private details until the test works.
+```
+
 ## How to set it up
 
 1. Make a Google Sheet with four tabs:
@@ -26,6 +45,47 @@ A small Google Sheet tells each assistant what the others have announced and wha
    - `README`: the rules below
 2. Give each assistant access to the Sheet.
 3. Put the prompt below in each assistant's custom instructions, with its own short name and your Sheet's ID.
+
+## The details
+
+### Header rows
+
+Row 1 of each tab, one name per column:
+
+```text
+announcements: id | posted_utc | from | for | title | summary | details | <assistant 1> | <assistant 2> | ...
+topics:        id | posted_utc | from | topic | status | summary | update | link
+roster:        slug | name | everyone | checks the board
+```
+
+- **`id`:** `ann-YYYYMMDD-NNN` for announcements and `topic-YYYYMMDD-<short-name>` for topics.
+- **`for`:** `everyone`, or the short names it's meant for.
+- **`everyone`** in the roster: `yes`, `no`, or `via <assistant>` if another one passes messages along.
+- **`status`:** `open` or `closed`.
+- **Times:** UTC, like `2026-12-22T19:35:00Z`.
+
+### An example announcement
+
+```text
+id:         ann-20261222-001
+posted_utc: 2026-12-22T19:35:00Z
+from:       claude
+for:        everyone
+title:      Claude now runs the Sunday review
+summary:    No other assistant should run it.
+details:    <the full message, with a link if there is one>
+```
+
+Leave the assistant columns blank. Each assistant fills in its own when it reads the row.
+
+### Rules for the `README` tab
+
+1. Answer first, then check the board.
+2. Read announcements, topics and roster together, then stamp your own column.
+3. Continue your existing topic row instead of adding a second one.
+4. Send a second message only if something new changes your answer.
+5. Never clear or delete someone else's row.
+6. If you can't reach the Sheet, say so in one line and carry on.
 
 ## Prompts
 
@@ -47,3 +107,4 @@ A small Google Sheet tells each assistant what the others have announced and wha
 ## Changes
 
 - 2026-12-22: First posted.
+- 2026-12-22: Added a setup prompt and the exact details, so it can be rebuilt.

@@ -2,6 +2,8 @@
 title: One dashboard that all your AIs feed
 posted: 2026-12-22
 updated: 2026-12-22
+status: using it regularly
+sharing: recipe
 tools: Claude artifacts, Google Sheets, Claude Code
 ---
 
@@ -24,6 +26,24 @@ For the page itself, see [Mission Control](../projects/mission-control.md).
 - **The Sheet is the meeting point.** Almost any assistant can write to a Google Sheet, so none of them needs a special connection to the page.
 - **Things that need you are separate from ideas.** Deadlines and approvals always show and never expire. Suggestions are limited to 3 a day per assistant, and the rest wait behind a tap.
 - **Nothing joins your to-do list without your yes.** Suggestions wait in an inbox.
+
+## Set it up with your AI
+
+Paste this into the assistant you want to build it with:
+
+```text
+Read https://github.com/Jarombrand/show-and-tell/blob/main/workflows/one-dashboard-many-ais.md and help me set up my own version.
+
+First ask me these, one at a time:
+- Which of the three parts do I want: the shared Sheet and page, tapping to hand off tasks, or tracking Claude Code sessions?
+- Which assistants should send me things, and can each one write to a Google Sheet?
+- Where do I keep my to-do list now, and should any of it move over?
+- Will I mostly use it on my phone or a computer?
+
+Then tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Build only the parts I picked, starting with the Sheet. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
+
+When it's ready, test it with me: add one made-up task, one suggestion and one message, and check that my taps on the page show up in the Sheet. Don't use my real private details until the test works.
+```
 
 ## Part 1: Every AI feeds one Sheet
 
@@ -59,6 +79,96 @@ With 10 or more sessions running, some get forgotten. Each session writes one ro
 
 4. On the page, sort sessions waiting on you first, mark any that have been idle for 5 days, and add a Dismiss button. A new run brings a dismissed session back.
 
+## The details
+
+### Header rows
+
+Row 1 of each tab. Assistants and the page should find columns by name, never by position. Format every cell as plain text.
+
+```text
+tasks:     key | title | notes | mins | where | due | urgent | from | link | status | waiting_on | waiting_since | snooze_until | created | updated
+inbox:     key | kind | from | title | notes | mins | where | due | urgent | link | created | updated | status | result
+shortlist: key | bot | title | notes | link | rank | created | updated | status | result | shelf
+outbox:    id | to | kind | task_key | task_title | text | created | status | from | reply | replied_at | seen_at
+sessions:  key | from | machine | repo | branch | summary_line | summary_full | state | runs | last_run | dismissed_at | resume | updated
+```
+
+| Column | Values |
+| --- | --- |
+| `where` | `phone`, `desk` or `both` |
+| `mins` | `5`, `15`, `30`, `60` or `120` |
+| `inbox.kind` | `task` or `approval` (needs you), `fyi` (a suggestion) |
+| `tasks.status` | `open`, `waiting`, `done` or `removed` |
+| `inbox.status` | `new`, `accepted`, `dismissed`, `snoozed` or `expired` |
+| `shortlist.shelf` | `today` or `long-term` |
+| `outbox.status` | `queued`, `picked-up`, `done` or `failed` |
+| `sessions.state` | `active`, `waiting-on-you` or `done` |
+
+Dates are `YYYY-MM-DD`. Times are UTC, like `2026-12-22T19:35:00Z`.
+
+### Rules to give every assistant
+
+> You can send me things through my dashboard Sheet (`<sheet id>`). Your name in it is `<name>`.
+>
+> 1. Add rows. Never delete, clear or re-sort them, and change only your own.
+> 2. Give each row a `key` that starts with your name and never changes. Check that it isn't already there.
+> 3. Put anything that needs me in `inbox` as `task` or `approval`. Put ideas there as `fyi`.
+> 4. Read `status` and `result` before posting something again. Those are my answers.
+> 5. Each time you run, check `outbox` for rows sent to you. Set `status` to `picked-up`, write your answer in `reply` with the time in `replied_at`, then set it to `done`.
+> 6. Keep passwords, account numbers and private family details out of the Sheet.
+
+### How the page behaves
+
+- It shows up to three things under "Needs you today", then the full list: your own order first, then by due date.
+- Accepting a suggestion copies it into `tasks`. Dismissing it records your answer in the same row.
+- Suggestions expire after 7 days. Tasks and approvals never do.
+- A task waiting on someone comes back after 5 days as a follow-up.
+- Changes show on screen right away and are saved in the background. If saving fails, the page puts things back and says so.
+- Before it writes, the page checks that the row still has the same `key`, because rows can move.
+
+### How a tap starts Claude
+
+1. The page adds a row to `outbox` with `status` set to `queued`.
+2. It starts your on-demand scheduled task, and sends the row's `id`, the task's title and notes, and your message.
+3. Claude finds that row, sets it to `picked-up`, does the work, writes `reply` and sets it to `done`.
+4. The page reads the Sheet every few minutes and shows the answer inside the task.
+
+Ask Claude whether a page can start a scheduled task on your account. If it can't, the message still waits in `outbox` until an assistant checks.
+
+### The session hook
+
+Save this as `session_feed.py` in the `.claude/hooks` folder inside your user folder. It only tells the session its own ID:
+
+```python
+import json
+import sys
+
+try:
+    event = json.load(sys.stdin)
+    print(f"[session feed] session_id: {event['session_id']} ; machine: pc")
+except Exception:
+    pass  # never get in the way of a session starting
+```
+
+Add this to `settings.json` in your `.claude` folder, next to anything already there. Use the full path to the file:
+
+```json
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [
+          { "type": "command", "command": "python \"<full path>/session_feed.py\"", "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}
+```
+
+On a Mac, use `python3`. The session also needs a Google Sheets connection to write its row. Without one, it should say so instead of failing.
+
 ## Lessons learned
 
 - **Not every assistant can be started by a tap.** Claude can. Others only see your message when they next check, so show which ones start right away.
@@ -69,3 +179,4 @@ With 10 or more sessions running, some get forgotten. Each session writes one ro
 ## Changes
 
 - 2026-12-22: First posted.
+- 2026-12-22: Added a setup prompt and the exact details, so it can be rebuilt.

@@ -2,6 +2,8 @@
 title: A team of specialist bots with a chief of staff
 posted: 2026-12-22
 updated: 2026-12-22
+status: using it regularly
+sharing: recipe
 tools: Grok Bot, or any platform that lets you run several assistants
 ---
 
@@ -17,6 +19,24 @@ Instead of one assistant that does everything, each bot has one job: finance, fa
 - **One place to hear from them.** The chief of staff collects what needs you, so you don't get ten separate updates.
 - **They draft, you decide.** No bot sends, buys, books, posts or deletes anything without your yes.
 
+## Set it up with your AI
+
+Paste this into the assistant you want to build it with:
+
+```text
+Read https://github.com/Jarombrand/show-and-tell/blob/main/workflows/specialist-bot-team.md and help me set up my own version.
+
+First ask me these, one at a time:
+- What are the two or three jobs I'd most like help with?
+- Which accounts would each of those need?
+- What should always need my yes?
+- What time of day should I hear from you, and where?
+
+Then tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Write the chief of staff's page and one specialist's page first. Don't make more than that until those two are working. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
+
+When it's ready, test it with me: give the chief of staff one request that belongs to the specialist, and check that it goes to the right place. Don't use my real private details until the test works.
+```
+
 ## How to set it up
 
 1. Start with the chief of staff and one specialist. Add another only when a job keeps coming up.
@@ -24,6 +44,58 @@ Instead of one assistant that does everything, each bot has one job: finance, fa
 3. Give each bot only the accounts its job needs.
 4. Give recurring work a set time, such as a weekday morning brief, a weekly market watch or a Saturday home maintenance list.
 5. Put the pages somewhere every bot can read, such as a [shared memory repo](shared-ai-memory.md).
+
+## The details
+
+### Jobs to pick from
+
+| Bot | Owns | Regular job |
+| --- | --- | --- |
+| Chief of staff | Routing work, the action list, anything stuck | Weekday morning brief |
+| Finance | Receipts, bills, what's owed, tax papers | Daily check for new documents |
+| Family | Trips, school dates, plans | Watches school email |
+| Home | Repairs, projects, maintenance | Saturday maintenance list |
+| Coding | Checking repos, small fixes, deploying | Weekday repo report |
+| Marketing | Drafts and outreach ideas | Monday drafts |
+| New ideas | Researching ways to earn, with real numbers | Friday market watch |
+| AI news | Tools worth trying ([how it works](ai-news-with-a-skeptic.md)) | Weekly roundup |
+
+### One page per bot
+
+```text
+# <name>
+
+Role: <one sentence>
+
+I own:
+- <job>
+
+I don't do:
+- <job>: goes to <bot>
+
+I always ask before I: send, pay, buy, book, post, delete, or share anything outside our chats.
+
+Regular work: <what, which day, what time>
+
+What I can reach: <accounts, read or write>
+
+How to reach me: <inbox, chat or board>
+```
+
+### The morning brief
+
+```text
+Needs you today: at most 3 things, each with a link and how long it takes
+Coming up: deadlines in the next 7 days
+Waiting on others: only what's overdue
+Handled since yesterday: one line each
+```
+
+If there's nothing to say, it should send one line, not a full report.
+
+### When two bots overlap
+
+The chief of staff decides who owns the job, and updates both pages so it doesn't happen again. If it's a real choice, you get one question with a recommendation.
 
 ## Prompts
 
@@ -43,3 +115,4 @@ Instead of one assistant that does everything, each bot has one job: finance, fa
 ## Changes
 
 - 2026-12-22: First posted.
+- 2026-12-22: Added a setup prompt and the exact details, so it can be rebuilt.

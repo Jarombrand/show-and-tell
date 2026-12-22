@@ -17,11 +17,24 @@ One or two sentences: the problem it solves and what you get. Add a real example
 
 The choices you made and the reasons behind them. If you're still trying it out, say what made you try it.
 
+## Set it up with your AI
+
+For a recipe or a copy. One prompt a friend can paste into their own assistant. It should:
+
+- link to this post
+- ask them a few questions about their own tools first, one at a time
+- say what it will make, and wait for a yes
+- end with a small, safe test
+
 ## How to set it up
 
 For a recipe or a copy, write enough for someone else's assistant to finish it without asking you. If you only want to share the idea, say so.
 
 Numbered steps another assistant could follow, including any account, plan or app it needs. If there's code or a file to copy, link it here (see "Sharing code and files" in `AGENTS.md`).
+
+## The details
+
+For a recipe. The exact things an assistant can't guess: file and column names, allowed values, rules, templates, settings and short scripts.
 
 ## Prompts
 

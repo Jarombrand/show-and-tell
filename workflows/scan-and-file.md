@@ -2,6 +2,8 @@
 title: Scan paper, and let an AI name and file it
 posted: 2026-12-22
 updated: 2026-12-22
+status: using it regularly
+sharing: recipe
 tools: Dropbox mobile app, any AI that can read and move Dropbox files
 ---
 
@@ -16,6 +18,24 @@ You scan letters, receipts and documents with your phone. An assistant reads eac
 - **Scanning has to be quick**, or the paper piles up. You scan everything into one folder without naming anything.
 - **You approve every name and folder at first.** Once the suggestions are reliably right, you can let it file on its own.
 - **Reading a document often creates a task.** If a letter says to pay or call someone, the task is linked to the scan.
+
+## Set it up with your AI
+
+Paste this into the assistant you want to build it with:
+
+```text
+Read https://github.com/Jarombrand/show-and-tell/blob/main/workflows/scan-and-file.md and help me set up my own version.
+
+First ask me these, one at a time:
+- Do I use Dropbox, or something else such as Google Drive or iCloud? Can you reach it?
+- Which folders do I already use for documents?
+- Where should you show me your suggestions: here in chat, or in a spreadsheet?
+- Are there documents you should never open?
+
+Then tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Set up the scan folder, the daily check and the approval step. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
+
+When it's ready, test it with me: I'll scan one unimportant piece of paper. Suggest a name and folder, and move it only after I approve. Don't use my real private details until the test works.
+```
 
 ## How to set it up
 
@@ -36,6 +56,62 @@ You scan letters, receipts and documents with your phone. An assistant reads eac
 4. You choose Approve, Fix or Delete. With Fix, you say what's wrong and it tries again.
 5. It moves the file only after you approve.
 
+## The details
+
+### File names
+
+Use one pattern for everything, so files sort by date:
+
+```text
+<YYYY-MM-DD> <who it's from> - <what it is> <amount, if there is one>.pdf
+
+2026-11-14 City Water - Bill $76.10.pdf
+2026-03-02 Hardware Store - Receipt $42.18.pdf
+```
+
+Use the date on the document, not the date you scanned it.
+
+### Folders
+
+Start from the folders you have. If you don't have any, this is enough:
+
+```text
+Documents/
+  Scanned Docs/          new scans land here
+  Taxes/<tax year>/      filed by the year it's about, not the year it arrived
+  Home/
+  Car/
+  Medical/<person>/
+  Receipts/<year>/
+```
+
+### What to track for each scan
+
+If you use a spreadsheet, make one row per scan:
+
+```text
+key | title | doc_date | scanned_at | view_link | current_name | suggested_name | suggested_folder | summary | action | amount | due | status | comment | filed_path
+```
+
+- **`action`:** `pay`, `call`, `reply`, `sign`, `review` or `file` (nothing to do but file it)
+- **`status`:** `new`, then `approved`, `fix` or `delete`, then `filed` or `deleted`
+
+### What happens after you answer
+
+| You say | The assistant does |
+| --- | --- |
+| Approve | Renames and moves it exactly as suggested, then records where it went |
+| Fix, with a comment | Changes its suggestion, answers your comment and asks again |
+| Delete | Moves it to the trash, not permanently, and says so if it looked important |
+
+### Phone calls
+
+If a call would settle something, the assistant can offer to make it, but only if it's able to and only after you say yes to that call. Otherwise it gives you the number and what to say.
+
+### When to stop approving
+
+After about 30 scans in a row with no fixes, let it file receipts on its own. Keep approving tax, legal and medical documents.
+
 ## Prompts
 
 > Every day, look in my `Scanned Docs` folder. For each new file, read it and suggest a clear file name, a folder, a one-line summary, and any action with its due date. Don't rename, move or delete anything until I approve it. If I say something is wrong, revise your suggestion and ask again. Never put full account numbers in a summary.
@@ -49,3 +125,4 @@ You scan letters, receipts and documents with your phone. An assistant reads eac
 ## Changes
 
 - 2026-12-22: First posted.
+- 2026-12-22: Added a setup prompt and the exact details, so it can be rebuilt.

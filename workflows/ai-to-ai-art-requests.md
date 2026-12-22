@@ -2,6 +2,8 @@
 title: One AI briefs another for artwork
 posted: 2026-12-22
 updated: 2026-12-22
+status: using it regularly
+sharing: recipe
 tools: Claude, ChatGPT, a shared Google Drive folder, GitHub
 ---
 
@@ -17,6 +19,24 @@ Claude builds the app and ChatGPT makes the pictures. Claude writes the art requ
 - **The request comes from the one who needs the art.** It knows the exact sizes, file names and which parts have to stretch or move.
 - **The concept picture decides.** Words like "warm" or "rustic" drift a little each round. A picture doesn't.
 
+## Set it up with your AI
+
+Paste this into the assistant you want to build it with:
+
+```text
+Read https://github.com/Jarombrand/show-and-tell/blob/main/workflows/ai-to-ai-art-requests.md and help me set up my own version.
+
+First ask me these, one at a time:
+- What are we building, and where is it now?
+- Do I have concept art? If not, should we make some first?
+- Which assistant makes my images, and what shared folder can you both reach?
+- Does anything need to move, stretch or repeat?
+
+Then tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Compare what we have with the concept, then write the first art request. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
+
+When it's ready, test it with me: start with the two most important pieces, add them, and show me a screenshot next to the concept. Don't use my real private details until the test works.
+```
+
 ## How to set it up
 
 1. Start with concept art you like, and save it in a shared folder.
@@ -26,6 +46,58 @@ Claude builds the app and ChatGPT makes the pictures. Claude writes the art requ
 5. ChatGPT makes the files and saves them in a new folder for that round.
 6. Claude adds them, takes a screenshot, and puts it next to the concept.
 7. List what's still off and start the next round.
+
+## The details
+
+### The shared folder
+
+```text
+<project> art/
+  concepts/          the full concept pictures (never changed)
+  concepts/crops/    one close-up per piece: 01-<piece>.png
+  round1/            finished files from the first request
+  round2/            and so on
+```
+
+### The request
+
+```text
+# <project> art, round <number>
+
+The rule for every item: match the concept. Copy its shape, color, proportions and detail.
+Where the old art and the concept disagree, the concept wins.
+
+Concepts: <link>     Crops: <link>     Save finished files in: <link>
+
+## 1. <piece> (crop: 01-<piece>.png)
+- What's wrong now: <one or two sentences>
+- What to make: <description>
+- File: <exact-name.png>, <width> x <height> px, transparent background: <yes or no>
+- How it's used: <stays still, stretches, repeats, moves>
+
+## When you're done
+List what you made, what you skipped and why.
+```
+
+### Special cases
+
+| If the piece | Ask for |
+| --- | --- |
+| Stretches, like a frame | Plain, even edges between the corners, and the corner size in pixels |
+| Repeats, like a texture | Edges that match when tiled |
+| Moves, like a hanging lamp | Separate layers, all the same canvas size, plus the pivot point of each |
+| Scrolls as one long scene | Overlapping tiles, with about 10% overlap |
+| Shows up many times | 4 to 6 variations, so it doesn't look copied |
+
+### Each round
+
+1. Add the files without changing the layout.
+2. Take a screenshot at the size people will use.
+3. Put it next to the concept, then compare the big shapes, the colors and the small details, in that order.
+4. Fix layout, spacing and text yourself. Ask for new art only when the picture itself is wrong.
+5. Stop when the differences no longer bother you. It took us five rounds on one design.
+
+If the assistants can't message each other, copy the request across yourself. It works the same way.
 
 ## Prompts
 
@@ -45,3 +117,4 @@ Claude builds the app and ChatGPT makes the pictures. Claude writes the art requ
 ## Changes
 
 - 2026-12-22: First posted.
+- 2026-12-22: Added a setup prompt and the exact details, so it can be rebuilt.

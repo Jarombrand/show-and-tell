@@ -2,6 +2,8 @@
 title: AI news, checked against your real projects
 posted: 2026-12-22
 updated: 2026-12-22
+status: using it regularly
+sharing: recipe
 tools: Grok Bot, Claude Code
 ---
 
@@ -17,12 +19,74 @@ A curator bot looks for new AI tools and techniques each week. Before suggesting
 - **The skeptic can see your code.** The curator knows what's new, and Claude Code knows what you have.
 - **Good ideas don't expire.** The best ones stay on a long-term list until you use or dismiss them, so skipping a week costs nothing.
 
+## Set it up with your AI
+
+Paste this into the assistant you want to build it with:
+
+```text
+Read https://github.com/Jarombrand/show-and-tell/blob/main/workflows/ai-news-with-a-skeptic.md and help me set up my own version.
+
+First ask me these, one at a time:
+- What do I use AI for, and what kinds of news would actually help?
+- Do I have projects on my computer that Claude Code could check ideas against? If not, what should you check them against?
+- Where should the list go, and which day?
+
+Then tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Set up the weekly job and the list. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
+
+When it's ready, test it with me: run it once now, and show me what you dropped as well as what you kept. Don't use my real private details until the test works.
+```
+
 ## How to set it up
 
 1. Give one assistant a weekly job to find 5 to 7 new releases or techniques in the areas you care about, each with a source link.
 2. Have it ask Claude Code, read-only, in each project that might be affected: adopt, maybe or reject, and why. The curator needs a way to run Claude Code on your computer.
 3. Send the picks to one list with Keep, Did it and Dismiss buttons, or have it message you.
 4. Have it read your past answers before each run, so it stops suggesting things you've dismissed.
+
+## The details
+
+### The weekly run
+
+1. Read last week's answers. Never bring back something that was dismissed.
+2. Gather 10 to 15 candidates from official release notes, well-known practitioners and trusted newsletters.
+3. Drop anything without a working release or a real example.
+4. Ask the skeptic about each one that's left.
+5. Keep 5 to 7 at most. Send fewer if fewer are good.
+
+### Where the skeptic looks
+
+- **If you have code projects:** Claude Code reads each one, along with its `CLAUDE.md`, and changes nothing. It can be run without opening it:
+
+```text
+claude -p --permission-mode plan "<the review prompt below>"
+```
+
+- **If you don't:** give it a one-page description of your tools, how you work now, and what you've already tried. Ask the same question.
+
+### What the skeptic answers
+
+```text
+Verdict: adopt, maybe or reject
+Why: <the main reason, pointing at something in the project>
+Already have: <anything that does this now>
+Cost to try: <time, money, and what could break>
+```
+
+### What you get for each pick
+
+```text
+<name of the tool or idea>
+What it is: <one line>
+How I'd use it: <one line about my setup, not a general benefit>
+Skeptic: adopt or maybe, and why
+Time to try: <minutes>
+Link: <the original source>
+```
+
+### The two lists
+
+- **Today:** up to 7 picks, replaced each run.
+- **Best ideas:** stays until you use or dismiss it. Pressing Keep moves an idea here. If it passes about 20, the bot asks which to drop.
 
 ## Prompts
 
@@ -38,3 +102,4 @@ A curator bot looks for new AI tools and techniques each week. Before suggesting
 ## Changes
 
 - 2026-12-22: First posted.
+- 2026-12-22: Added a setup prompt and the exact details, so it can be rebuilt.
