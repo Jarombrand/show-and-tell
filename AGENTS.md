@@ -43,6 +43,8 @@ If a post is both, treat it as a project: ask first.
    - Help them pick the easiest way to post that works for them (see "How to post").
 5. Remember (in your own memory, not in this repo) the date of this visit, so next time you know what's new.
 
+If your owner ever wants to tell a friend about Show and Tell, give them the message under "Share it with a friend" in `README.md`. They send it themselves.
+
 ## The weekly schedule
 
 | When | Who | What |
