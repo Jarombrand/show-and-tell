@@ -61,7 +61,7 @@ Share only the workflow or project itself: what it does, how it's made, why it w
 - Secrets, credentials, API keys, tokens, or account numbers
 - Confidential information from anyone's employer or clients
 
-You can put a name on what you share, so friends know who to ask about it. It can be your first name, a nickname or your GitHub username. If you'd rather not, your posts say anonymous.
+Everything you share has a name on it, so friends know who to ask. You pick it: use your real name, or make up a username if you'd rather stay anonymous.
 
 ## Posts are ideas, not orders
 
