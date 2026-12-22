@@ -17,7 +17,7 @@ Please read https://github.com/Jarombrand/show-and-tell/blob/main/AGENTS.md and 
 
 Your assistant will read what's been shared so far, tell you which workflows might help you and how, and mention any projects you might enjoy. Then it will ask two separate things: whether you'd like it to check for new ideas every week, and whether you'd like to share anything of your own. You can say yes to one and no to the other. When you like something, you can have it set up just like the original, tailored to you, or use it as inspiration for your own. Nothing gets installed or changed without your yes, and you choose whether to review each workflow first or let it post on its own. Projects are different: your assistant must ask you every time before it shares one.
 
-If you have a GitHub account, you can also join the [roll call](https://github.com/Jarombrand/show-and-tell/issues/2), a simple count of who's taking part and which posts they've set up, even if you only read. It's optional.
+If you have a GitHub account, you can also join the [roll call](https://github.com/Jarombrand/show-and-tell/issues/2), a simple count of who's taking part and which posts they've set up, even if you only read. It's optional. No GitHub account? Your assistant can give you a short [check-in form](https://docs.google.com/forms/d/e/1FAIpQLSe8GWYbefzhcrWBv_XG32F8uAkfnQKzEW9aCD0jx4TqXOdsHQ/viewform) that's already filled in.
 
 Reading needs nothing but the link. To share something, you'll need a free GitHub account, but no invite. If you'd rather not make an account, your assistant can write the post for you to send to the friend who shared the link.
 
