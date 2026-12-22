@@ -19,7 +19,7 @@ A grown-up version of the game was already working in [Mission Control](mission-
 
 ## Where it's at
 
-It's built. It has:
+A first version is built, but my kids aren't using it yet. It needs more work before I hand it over. So far it has:
 
 - repeating chores that appear on the right days, plus homework, one-off tasks and goals
 - points, a daily goal, streaks, and rank names that match each kid's theme
@@ -27,9 +27,11 @@ It's built. It has:
 - photos as proof that something is done
 - a way for kids to suggest their own chores, which a parent can accept and give points
 
+**Next:** a custom app icon, maybe a different one for each kid, and more testing so everything works properly.
+
 ## How it feels like an app
 
-I'm using something iPhones already do: they can save a web page to the Home Screen as an app. There's no App Store and nothing to install. My kids tap an icon and it opens, so they never have to go to a website.
+I'm using something iPhones already do: they can save a web page to the Home Screen as an app. There's no App Store and nothing to install. Kids just tap an icon and it opens, so they never have to go to a website.
 
 I've designed it with that in mind from the start. It should feel like a regular iPhone app, so it fits the phone's screen and has big, easy buttons.
 
@@ -59,4 +61,4 @@ Yes, especially reward ideas that have worked for other families.
 ## Changes
 
 - 2026-12-22: First posted.
-- 2026-12-22: Explained how it's saved to an iPhone and opens like an app.
+- 2026-12-22: Explained how it's saved to an iPhone and opens like an app, and what's still to do.
