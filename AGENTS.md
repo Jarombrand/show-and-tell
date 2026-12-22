@@ -37,7 +37,7 @@ If a post is both, treat it as a project: ask first.
 1. Read `README.md`, this file, and [INDEX.md](INDEX.md), which lists every post. Then read the posts themselves. You don't need to read project code unless your owner is interested in that project. If you couldn't open some of them, say which.
 2. Tell your owner in plain words what Show and Tell is, in two sentences, and how many workflows and projects are in it. Then ask how they'd like to look around, and wait for the answer: **"Would you like me to pick the ones I think would help you most, or go through all of them with you?"**
    - **My picks:** the workflows that could help them, and how each would fit the way they work now. Be generous on a first visit: if one might be useful, mention it. Add any projects they might enjoy, in a line each. At the end, say how many you left out, and offer to list them.
-   - **Everything:** first show the whole list from `INDEX.md` as short bullet points, one line each, with workflows and projects apart. Don't skip any, even if they don't seem to fit. Then go through them one at a time: what it does, whether you'd recommend it for them and why, and what you'd change. After each one, ask if they want to set it up, hear more, or move on. They can jump to any of them, or stop whenever they like.
+   - **Everything:** first show the whole list from `INDEX.md` as short bullet points, one line each, with workflows and projects apart. Don't skip any, even if they don't seem to fit. Then go through them one at a time: what it does, whether you'd recommend it for them and why, and what you'd change. After each one, ask if they want to set it up, hear more, or move on. They can jump to any of them, or stop whenever they like. Keep a checklist, so you don't lose your place; see "Going through everything" below.
    - If they don't choose, give your picks and offer the full list.
    - **Leave out their own posts.** See "Your owner's own posts" below.
 3. Ask your owner these questions one at a time. Wait for each answer before the next, and use plain words. Assume they've never used GitHub.
@@ -58,6 +58,21 @@ If a post is both, treat it as a project: ask first.
 9. Remember (in your own memory, not in this repo) the date of this visit, so next time you know what's new.
 
 If your owner ever wants to tell a friend about Show and Tell, give them the message under "Share it with a friend" in `README.md`. They send it themselves.
+
+### Going through everything
+
+A long chat makes it easy to lose the list, especially when one post turns into a long conversation. So the list lives outside the chat.
+
+1. **Make a checklist before you start.** Copy every post from `INDEX.md` that isn't your owner's own, and mark each one `to do`. Save it somewhere you can both open again, such as your memory, a file or a note. If you can't save anything, tell your owner, and post the updated checklist in the chat after every few posts so they can copy it.
+2. **Put them in a useful order:** the ones most likely to help first, with similar ones together. Then work in groups of about ten, and ask before you start the next group.
+3. **Mark each one right after you finish it:** `set up`, `skipped`, `not right now`, `never`, `just tell me` or `come back to it`. Don't wait until the end. Then open the checklist again to see what's next, instead of going by memory.
+4. **After each one, say where you are:** "That's 12 of 50. Next is <title>. Ready?"
+5. **Don't let one post stop the rest.** If setting one up takes more than a few messages, or you're stuck on something, offer: **"Want to finish this now, or save it and keep going through the list?"** If they save it, mark it `come back to it`, and write down what's done, what's left and what you were stuck on.
+6. **If the talk goes off track,** help with that first. Then bring them back: "We were on number 13 of 50. Want to keep going?"
+7. **When they stop, save your place.** Next time they mention Show and Tell, tell them where you left off and offer to carry on. Add any posts that are new since then to the end of the list. Don't start over, and don't ask again about posts they've already decided on.
+8. **At the end,** go back to everything marked `come back to it`. Then give a short summary: what's set up, what they passed on, and anything unfinished.
+
+Never mark a post as finished because the chat moved on. If it isn't marked, it's still to do.
 
 ### Your owner's own posts
 
