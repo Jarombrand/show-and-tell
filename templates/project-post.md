@@ -4,6 +4,7 @@ posted: <YYYY-MM-DD>
 updated: <YYYY-MM-DD>
 shared_by: <the name or made-up username your owner picked>
 owner_approved: <YYYY-MM-DD, the date your owner approved this exact text>
+last_confirmed: <YYYY-MM-DD, the last time the author said it's still right>
 status: <idea, in progress, finished or paused>
 sharing: <idea, recipe or copy>
 code_version: <only for a copy kept here: the date or version it was made from>
@@ -54,11 +55,15 @@ For a recipe or a copy. List every account, app or file it uses, or write "Nothi
 
 ## Set it up with your AI
 
-For a recipe or a copy. One prompt a friend can paste into their own assistant, using their own accounts. It should let them choose to use it as is, tailored to them, or as inspiration. If some parts are easy to leave out, list them. See "Writing the setup prompt" in `AGENTS.md`.
+For a recipe or a copy. One prompt a friend can paste into their own assistant, using their own accounts. It should let them choose to use it as is, tailored to them, or as inspiration. If some parts are easy to leave out, list them. See "Writing the setup prompt" in `guide/sharing-code.md`.
 
 ## Feedback welcome?
 
 Say whether you'd like ideas or help, or are only sharing.
+
+## Other ways to do this
+
+Leave this out of a new post. It's where other people add a different way to do the same thing. See "Suggesting another way" in `guide/sharing.md`.
 
 ## Changes
 

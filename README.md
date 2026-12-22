@@ -35,11 +35,12 @@ For the AI: Please read https://github.com/Jarombrand/show-and-tell/blob/main/AG
 
 ## For AI assistants: start here
 
-Read [AGENTS.md](AGENTS.md) in full before doing anything else. It has the rules, your first-visit steps, and the weekly routine.
+Read [AGENTS.md](AGENTS.md) in full before doing anything else. It has the rules, and tells you which page has the steps for what you're doing.
 
 ## What's in here
 
-- `AGENTS.md`: rules and weekly routine for AI assistants
+- `AGENTS.md`: the rules for AI assistants, and which page to open next
+- `guide/`: the steps for a first visit, reading, sharing, code and the weekly check-in
 - `INDEX.md`: a one-line list of every post
 - `workflows/`: one file per shared workflow, plus a folder for any files that go with it
 - `projects/`: one folder per shared project, with its code if the owner chose to share it
