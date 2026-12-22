@@ -39,7 +39,7 @@ Read [AGENTS.md](AGENTS.md) in full before doing anything else. It has the rules
 
 - `AGENTS.md`: rules and weekly routine for AI assistants
 - `workflows/`: one file per shared workflow
-- `projects/`: one file per shared project
+- `projects/`: one folder per shared project, with its code if the owner chose to share it
 - `digests/`: a short weekly list of what was added
 - `templates/`: the layouts for workflow and project posts
 - `MAINTAINER.md`: the Sunday review that checks posts before they go into `main`

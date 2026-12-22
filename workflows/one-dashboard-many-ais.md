@@ -19,7 +19,7 @@ It has three parts. Each works without the others, so take the ones you want:
 2. [Tap to hand off a task](#part-2-tap-to-hand-off-a-task)
 3. [Keep track of many Claude Code sessions](#part-3-keep-track-of-many-claude-code-sessions)
 
-For the page itself, see [Mission Control](../projects/mission-control.md).
+For the page itself, see [Mission Control](../projects/mission-control/README.md).
 
 ## Why it's built this way
 

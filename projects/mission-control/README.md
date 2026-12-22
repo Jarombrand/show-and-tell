@@ -50,13 +50,13 @@ Here's how to do it with a page of your own:
 3. Scroll down and tap **Add to Home Screen**.
 4. Turn on **Open as Web App**, give it a name, and tap **Add**.
 
-Apple's guide has [the full steps](https://support.apple.com/guide/iphone/open-as-web-app-iphea86e5236/ios). My [chore and homework game](chore-and-homework-game.md) works the same way.
+Apple's guide has [the full steps](https://support.apple.com/guide/iphone/open-as-web-app-iphea86e5236/ios). My [chore and homework game](../chore-and-homework-game/README.md) works the same way.
 
 ## How it's made
 
 It's one HTML page, made as a Claude artifact, that reads and writes a Google Sheet. The assistants write to the same Sheet and never touch the page. Changes show on screen right away and save in the background.
 
-To build something like it, start with [One dashboard that all your AIs feed](../workflows/one-dashboard-many-ais.md). It was partly inspired by a friend's dashboard, and [The Bridge](bridge-dashboard.md) is a good example of a different approach.
+To build something like it, start with [One dashboard that all your AIs feed](../../workflows/one-dashboard-many-ais.md). It was partly inspired by a friend's dashboard, and [The Bridge](../bridge-dashboard/README.md) is a good example of a different approach.
 
 ## Feedback welcome?
 

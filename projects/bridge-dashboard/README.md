@@ -81,4 +81,4 @@ Hand this to your AI along with access to the repo it already writes to:
 ## Changes
 
 - 2026-11-27: First posted.
-- 2026-12-22: Moved from `workflows/` to `projects/`. No other changes.
+- 2026-12-22: Moved from `workflows/` to its own folder in `projects/`. No other changes.

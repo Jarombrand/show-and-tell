@@ -5,6 +5,7 @@ updated: <YYYY-MM-DD>
 owner_approved: <YYYY-MM-DD, the date your owner approved this exact text>
 status: <idea, in progress, finished or paused>
 sharing: <idea, recipe or copy>
+code_version: <only for a copy kept here: the date or version it was made from>
 tools: <what it's made with>
 ---
 
@@ -36,7 +37,7 @@ Keep the one that matches `sharing` above, and delete the others.
 
 **Copy:**
 
-- Link: <the public repo or download page>
+- Code: <`code/` in this folder, or a link to the public repo or download page>
 - License: <for example, MIT>
 - Install: <numbered steps>
 

@@ -16,7 +16,7 @@ An app for each kid's iPhone that turns chores, homework and goals into a game. 
 
 ## Why I'm making it
 
-A grown-up version of the game was already working in [Mission Control](mission-control.md), so this gives kids their own. They get an app that feels like theirs, and parents don't have to keep asking what's done.
+A grown-up version of the game was already working in [Mission Control](../mission-control/README.md), so this gives kids their own. They get an app that feels like theirs, and parents don't have to keep asking what's done.
 
 ## Where it's at
 
