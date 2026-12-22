@@ -11,11 +11,11 @@ tools: Google Apps Script, Google Sheets
 
 ## What it is
 
-A simple web page for each kid that turns chores, homework and goals into a game. Parents approve things from their own dashboard.
+An app for each kid's iPhone that turns chores, homework and goals into a game. It's really a web page saved to the Home Screen, but it has its own icon and opens like any other app. Parents approve things from their own dashboard.
 
 ## Why I'm making it
 
-A grown-up version of the game was already working in [Mission Control](mission-control.md), so this gives kids their own. They get a page that feels like theirs, and parents don't have to keep asking what's done.
+A grown-up version of the game was already working in [Mission Control](mission-control.md), so this gives kids their own. They get an app that feels like theirs, and parents don't have to keep asking what's done.
 
 ## Where it's at
 
@@ -27,9 +27,22 @@ It's built. It has:
 - photos as proof that something is done
 - a way for kids to suggest their own chores, which a parent can accept and give points
 
+## How it feels like an app
+
+An iPhone can save a web page as an app, so there's no App Store and nothing to install. Kids tap an icon and it opens. They don't have to remember a website or keep a tab open.
+
+To set it up on each kid's iPhone:
+
+1. Open their private link in Safari.
+2. Tap Share. If you don't see it, tap the page menu button first.
+3. Scroll down and tap **Add to Home Screen**.
+4. Turn on **Open as Web App**, give it a name they'll like, and tap **Add**.
+
+The page is designed for this. It fits a phone screen and has big buttons, so it doesn't feel like a website. Apple's guide has [the full steps](https://support.apple.com/guide/iphone/open-as-web-app-iphea86e5236/ios).
+
 ## How it's made
 
-- Each page is a Google Apps Script web app connected to a Google Sheet. It's free, and it works in a phone's browser.
+- Each page is a Google Apps Script web app connected to a Google Sheet. It's free, and updates show up without reinstalling anything.
 - Each kid gets a private link that only shows their own items. They never see the Sheet.
 - The page runs from the parent's Google account, so the script has to check that each request only touches that kid's rows.
 - Photos are shrunk on the phone before they're uploaded, so they load quickly.
@@ -44,3 +57,4 @@ Yes, especially reward ideas that have worked for other families.
 ## Changes
 
 - 2026-12-22: First posted.
+- 2026-12-22: Explained how it's saved to an iPhone and opens like an app.
