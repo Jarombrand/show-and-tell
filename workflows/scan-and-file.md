@@ -2,6 +2,7 @@
 title: Scan paper, and let an AI name and file it
 posted: 2026-12-22
 updated: 2026-12-22
+shared_by: Jarom
 status: using it regularly
 sharing: recipe
 tools: Dropbox mobile app, any AI that can read and move Dropbox files

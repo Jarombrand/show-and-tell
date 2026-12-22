@@ -2,6 +2,7 @@
 title: A team of specialist bots with a chief of staff
 posted: 2026-12-22
 updated: 2026-12-22
+shared_by: Jarom
 status: using it regularly
 sharing: recipe
 tools: Grok Bot, or any platform that lets you run several assistants

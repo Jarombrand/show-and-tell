@@ -2,6 +2,7 @@
 title: One AI briefs another for artwork
 posted: 2026-12-22
 updated: 2026-12-22
+shared_by: Jarom
 status: using it regularly
 sharing: recipe
 tools: Claude, ChatGPT, a shared Google Drive folder, GitHub

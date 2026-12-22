@@ -2,6 +2,7 @@
 title: AI news, checked against your real projects
 posted: 2026-12-22
 updated: 2026-12-22
+shared_by: Jarom
 status: using it regularly
 sharing: recipe
 tools: Grok Bot, Claude Code

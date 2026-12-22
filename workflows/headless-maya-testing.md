@@ -2,6 +2,7 @@
 title: Test Maya tools without opening Maya
 posted: 2026-12-22
 updated: 2026-12-22
+shared_by: Jarom
 status: using it regularly
 sharing: recipe
 tools: Claude Code, Autodesk Maya (mayapy), Git
