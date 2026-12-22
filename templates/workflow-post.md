@@ -24,6 +24,7 @@ For a recipe or a copy. One prompt a friend can paste into their own assistant. 
 
 - link to this post
 - ask them a few questions about their own tools first, one at a time
+- let them choose to use it as is, tailored to them, or as inspiration for their own
 - say what it will make, and wait for a yes
 - end with a small, safe test
 

@@ -63,6 +63,7 @@ To build something like it, start with [One dashboard that all your AIs feed](..
 
 - **Code:** [`code/`](code/README.md) in this folder. It's a clean starter copy with none of my data in it.
 - **License:** MIT, so you can use it, change it and share it.
+- **Use it your way:** set it up just like mine, have your AI tailor it to you, or use it as inspiration and build your own. If you don't use Claude Code, for example, leave out the sessions view.
 - **Install:** follow the [setup guide](code/README.md), or paste the prompt below into Claude.
 
 A few things in my own version aren't in the copy: my money and family sections, and the part that will connect to my computer. The copy passed tests with made-up data, but nobody has set it up from scratch yet. If you're the first, tell me how it goes.
@@ -84,9 +85,11 @@ Paste this into Claude:
 ```text
 Read https://github.com/Jarombrand/show-and-tell/tree/main/projects/mission-control/code, starting with its README.md. If you can't open the files, ask me to download them for you.
 
-Tell me in plain words what it does and what it could read or change. Then ask me, one question at a time: which Google account to use, whether I want the calendar, which assistants I use, and whether I want to track one person's requests separately.
+Tell me in plain words what it does and what it could read or change. Then ask if I want it as is, tailored to me, or only as inspiration for my own version, and tell me which you'd pick. If I choose tailored, go through each part, suggest what to remove, change or add based on what I use, and let me decide on each one.
 
-Tell me everything you'll create and wait for my yes. Then follow the steps in the README one at a time, checking each before the next. Finish with the sample data, and help me delete it afterwards.
+After that, ask me, one question at a time: which Google account to use, whether I want the calendar, which assistants I use, and whether I want to track one person's requests separately.
+
+Tell me everything you'll create and wait for my yes. If I'm using the code, follow the steps in the README one at a time, checking each before the next. Finish with the sample data, and help me delete it afterwards.
 ```
 
 ## Feedback welcome?

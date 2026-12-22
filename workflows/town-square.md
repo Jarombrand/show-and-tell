@@ -74,7 +74,9 @@ First ask me these, one at a time:
 - Is there anything they should never write down?
 - Do I want both parts, or only the board to start with?
 
-Then tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Make the board first and check that it works, then the library. Then write the instruction I should paste into each assistant. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
+Then ask if I want it as is, tailored to me, or only as inspiration for my own version, and tell me which you'd pick. If I choose tailored, suggest what to remove, change or add based on what I use, and let me decide on each one.
+
+Next, tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Make the board first and check that it works, then the library. Then write the instruction I should paste into each assistant. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
 
 When it's ready, test it with me using made-up details: hand a small task to another assistant, have me open that one and say "You have a new message in Town Square", and check that it finds the request, does it and marks it done. Then ask one assistant about something a different one logged.
 ```

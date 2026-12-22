@@ -21,7 +21,24 @@ The page sends nothing to the person who shared it. It loads its fonts from Goog
 
 Paste this into Claude:
 
-> Read https://github.com/Jarombrand/show-and-tell/tree/main/projects/mission-control/code, starting with its README.md. If you can't open the files, ask me to download them for you. Tell me in plain words what it does and what it could read or change. Then ask me, one question at a time: which Google account to use, whether I want the calendar, which assistants I use, and whether I want to track one person's requests separately. Tell me everything you'll create and wait for my yes. Then do the steps below, one at a time, checking each before the next. Finish with the sample data, and help me delete it afterwards.
+> Read https://github.com/Jarombrand/show-and-tell/tree/main/projects/mission-control/code, starting with its README.md. If you can't open the files, ask me to download them for you. Tell me in plain words what it does and what it could read or change. Then ask if I want it as is, tailored to me, or only as inspiration for my own version, and tell me which you'd pick. If I choose tailored, go through each part, suggest what to remove, change or add based on what I use, and let me decide on each one. After that, ask me, one question at a time: which Google account to use, whether I want the calendar, which assistants I use, and whether I want to track one person's requests separately. Tell me everything you'll create and wait for my yes. If I'm using the code, do the steps below, one at a time, checking each before the next. Finish with the sample data, and help me delete it afterwards.
+
+## Making it fit you
+
+The core is the tasks, the inbox and the Sheet. Everything else can go if you don't need it:
+
+| Part | Leave it out if |
+| --- | --- |
+| Sessions | you don't use Claude Code |
+| Scans | nobody sorts scanned papers for you |
+| Calendar | you don't use Google Calendar, or don't want it connected |
+| Score | you don't want points and streaks |
+| Lists | you keep shopping lists somewhere else |
+| Shortlists | your assistants don't save up ideas for you |
+| One person's requests | you don't need it; it's already off unless you add a name |
+| `startsNow` | you don't have scheduled tasks; it's already off |
+
+For your AI: remove a part's tab, view, dashboard card, settings and connection together. Do one part at a time, and check that the page still opens and saves before the next. Unused tabs in the Sheet do no harm, so take the page parts out first.
 
 ## Steps
 

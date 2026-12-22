@@ -32,7 +32,9 @@ First ask me these, one at a time:
 - Which assistant makes my images, and what shared folder can you both reach?
 - Does anything need to move, stretch or repeat?
 
-Then tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Compare what we have with the concept, then write the first art request. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
+Then ask if I want it as is, tailored to me, or only as inspiration for my own version, and tell me which you'd pick. If I choose tailored, suggest what to remove, change or add based on what I use, and let me decide on each one.
+
+Next, tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Compare what we have with the concept, then write the first art request. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
 
 When it's ready, test it with me: start with the two most important pieces, add them, and show me a screenshot next to the concept. Don't use my real private details until the test works.
 ```

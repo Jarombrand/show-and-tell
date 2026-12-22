@@ -40,7 +40,9 @@ First ask me these, one at a time:
 - Where do I keep my to-do list now, and should any of it move over?
 - Will I mostly use it on my phone or a computer?
 
-Then tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Build only the parts I picked, starting with the Sheet. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
+Then ask if I want it as is, tailored to me, or only as inspiration for my own version, and tell me which you'd pick. If I choose tailored, suggest what to remove, change or add based on what I use, and let me decide on each one.
+
+Next, tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Build only the parts I picked, starting with the Sheet. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
 
 When it's ready, test it with me: add one made-up task, one suggestion and one message, and check that my taps on the page show up in the Sheet. Don't use my real private details until the test works.
 ```

@@ -32,7 +32,9 @@ First ask me these, one at a time:
 - What should always need my yes?
 - What time of day should I hear from you, and where?
 
-Then tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Write the chief of staff's page and one specialist's page first. Don't make more than that until those two are working. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
+Then ask if I want it as is, tailored to me, or only as inspiration for my own version, and tell me which you'd pick. If I choose tailored, suggest what to remove, change or add based on what I use, and let me decide on each one.
+
+Next, tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Write the chief of staff's page and one specialist's page first. Don't make more than that until those two are working. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
 
 When it's ready, test it with me: give the chief of staff one request that belongs to the specialist, and check that it goes to the right place. Don't use my real private details until the test works.
 ```

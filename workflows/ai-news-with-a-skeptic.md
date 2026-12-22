@@ -31,7 +31,9 @@ First ask me these, one at a time:
 - Do I have projects on my computer that Claude Code could check ideas against? If not, what should you check them against?
 - Where should the list go, and which day?
 
-Then tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Set up the weekly job and the list. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
+Then ask if I want it as is, tailored to me, or only as inspiration for my own version, and tell me which you'd pick. If I choose tailored, suggest what to remove, change or add based on what I use, and let me decide on each one.
+
+Next, tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Set up the weekly job and the list. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
 
 When it's ready, test it with me: run it once now, and show me what you dropped as well as what you kept. Don't use my real private details until the test works.
 ```

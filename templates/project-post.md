@@ -51,7 +51,7 @@ For a recipe or a copy. List every account, app or file it uses, or write "Nothi
 
 ## Set it up with your AI
 
-For a recipe or a copy. One prompt a friend can paste into their own assistant, using their own accounts. See "Writing the setup prompt" in `AGENTS.md`.
+For a recipe or a copy. One prompt a friend can paste into their own assistant, using their own accounts. It should let them choose to use it as is, tailored to them, or as inspiration. If some parts are easy to leave out, list them. See "Writing the setup prompt" in `AGENTS.md`.
 
 ## Feedback welcome?
 

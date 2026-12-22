@@ -31,7 +31,9 @@ First ask me these, one at a time:
 - What do you usually break, or what do I end up testing by hand most often?
 - Is there anything in the repo you must not touch?
 
-Then tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Add the skill, and write one small check for the tool I use most. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
+Then ask if I want it as is, tailored to me, or only as inspiration for my own version, and tell me which you'd pick. If I choose tailored, suggest what to remove, change or add based on what I use, and let me decide on each one.
+
+Next, tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Add the skill, and write one small check for the tool I use most. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
 
 When it's ready, test it with me: break something on purpose, show me the check failing, then undo it and show me the check passing. Don't use my real private details until the test works.
 ```

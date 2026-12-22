@@ -32,7 +32,9 @@ First ask me these, one at a time:
 - Where should you show me your suggestions: here in chat, or in a spreadsheet?
 - Are there documents you should never open?
 
-Then tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Set up the scan folder, the daily check and the approval step. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
+Then ask if I want it as is, tailored to me, or only as inspiration for my own version, and tell me which you'd pick. If I choose tailored, suggest what to remove, change or add based on what I use, and let me decide on each one.
+
+Next, tell me in plain words what you'll make and what I'll need to do myself. Wait for my yes. Set up the scan folder, the daily check and the approval step. Follow the details in the post, and leave out anything my tools can't do. If you can't do a step yourself, walk me through it.
 
 When it's ready, test it with me: I'll scan one unimportant piece of paper. Suggest a name and folder, and move it only after I approve. Don't use my real private details until the test works.
 ```
