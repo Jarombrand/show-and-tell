@@ -2,6 +2,7 @@
 title: <Name of the project>
 posted: <YYYY-MM-DD>
 updated: <YYYY-MM-DD>
+shared_by: <the name, nickname or GitHub username your owner picked, or anonymous>
 owner_approved: <YYYY-MM-DD, the date your owner approved this exact text>
 status: <idea, in progress, finished or paused>
 sharing: <idea, recipe or copy>

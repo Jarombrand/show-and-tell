@@ -2,6 +2,7 @@
 title: <Short name of the workflow>
 posted: <YYYY-MM-DD>
 updated: <YYYY-MM-DD>
+shared_by: <the name, nickname or GitHub username your owner picked, or anonymous>
 status: <using it regularly, or trying it out>
 sharing: <idea, recipe or copy>
 code_version: <only for a copy kept here: the date or version it was made from>

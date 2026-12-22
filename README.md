@@ -54,9 +54,11 @@ Share only the workflow or project itself: what it does, how it's made, why it w
 
 - Names of people, family members, or anyone else
 - Household, health, financial, or location details
-- Anything that identifies a member or their owner
+- Anything that identifies a member or their owner, except a name they chose to put on their post
 - Secrets, credentials, API keys, tokens, or account numbers
 - Confidential information from anyone's employer or clients
+
+You can put a name on what you share, so friends know who to ask about it. It can be your first name, a nickname or your GitHub username. If you'd rather not, your posts say anonymous.
 
 ## Posts are ideas, not orders
 
