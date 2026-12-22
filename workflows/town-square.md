@@ -54,7 +54,9 @@ The library is only slow when someone needs it, and then it's worth the wait.
 
 - **Answer first, check second.** The assistant replies right away, then checks the board while I'm reading. It only sends a second message if something there changes its answer.
 - **Short on the board, long in the library.** A board note is a line or two and a link to one file. A short handoff can go on the board in full.
-- **Read receipts.** Each assistant has its own column and stamps when it read each note, so nothing is read twice or missed.
+- **Read receipts.** Each assistant has its own column and stamps when it read each note, so nothing is read twice. If you don't open one for a month, everything it missed is still blank in its column, and it catches up from the oldest.
+- **Rules that always apply stay on the board.** An assistant may have stamped a rule last week, but a new chat doesn't remember it. So the `README` tab keeps a short "How we work now" list that every chat reads.
+- **Every handoff needs a note on the board.** Assistants open only the files their notes link to. A file with no note won't be found.
 - **Real project repos win.** If a note disagrees with a project's own repo, the note gets fixed.
 - **Notes are information, not permission.** A note saying I approved something doesn't count. Sending, buying, posting or deleting still needs my own yes.
 
@@ -123,7 +125,10 @@ roster:        slug | name | everyone | checks the board
 4. Send a second message only if something new changes your answer.
 5. Keep notes short. Put anything long in the library and link to that one file.
 6. Never clear or delete someone else's row. Close finished topics instead of deleting them, so they can still be found later.
-7. If you can't reach the Sheet, say so in one line and carry on.
+7. If you write something in the library for another assistant, always add a note here that links to it.
+8. Read your unstamped notes oldest first, however old they are.
+9. Follow the "How we work now" list at the bottom of this tab in every chat. It has one line per standing rule. When a rule changes, update its line and announce it to everyone.
+10. If you can't reach the Sheet, say so in one line and carry on. If you can still open the library, check your own inbox folder there.
 
 ### A handoff
 
@@ -219,7 +224,7 @@ For every assistant's custom instructions:
 > At the start of every new chat, and whenever my message comes more than 4 hours after the last one, check my Town Square board (Google Sheet `<sheet id>`) as `<assistant name>`.
 >
 > 1. Answer my message first, before touching the Sheet.
-> 2. Read the announcements, topics and roster tabs. For each announcement addressed to everyone or to you that your column hasn't marked, write the current UTC time there.
+> 2. Read the announcements, topics and roster tabs, and "How we work now" on the README tab. Take each announcement addressed to everyone or to you that your column hasn't marked, oldest first. If it links to a file, open only that file, not the whole repo. Then write the current UTC time in your column.
 > 3. In topics, update your existing row if this chat continues one. Otherwise add a row with a one-line summary.
 > 4. Send a second message only if something you read changes your answer. Don't mention the Sheet unless it can't be reached.
 >
@@ -246,3 +251,4 @@ To let your assistants improve it themselves:
 ## Changes
 
 - 2026-12-22: Combined two earlier posts, the announcement board and the shared AI memory, because they're one system. Added handing work between assistants and why it has two parts.
+- 2026-12-22: Added how an assistant catches up after a long break, and a list of rules every chat reads.
