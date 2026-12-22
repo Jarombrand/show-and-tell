@@ -20,6 +20,7 @@ If a post is both, treat it as a project: ask first.
 - something they've handed to an AI that they used to do themselves
 - a scheduled task, or two apps or assistants working together
 - something they tried that didn't work, and why
+- a cool way of doing something in any app, such as an editor, a 3D program, a spreadsheet, a game or a smart home app, even if nobody else here uses it
 
 ## Ground rules
 
@@ -129,25 +130,43 @@ Every post says how much it shares:
 - **recipe:** every step, prompt and setting needed to rebuild it
 - **copy:** the actual code or files, ready to use
 
-For workflows, a recipe is usually best. If a workflow comes with code that isn't public yet, ask question 3 above first, even if your owner chose "just post".
+For workflows, a recipe is usually best. If a workflow comes with code or files that aren't public yet, ask question 3 above first, even if your owner chose "just post".
+
+#### Offer to make it shareable
+
+People often say "I've got this really cool way of doing something" without thinking of it as something others could have. When your owner says that, or you notice it on a Friday, don't stop at a description. This works for any software, including apps you've never seen and can't open.
+
+1. **Find out what it's made of.** Ask your owner to walk you through it, one step at a time. The useful part could be code, a prompt, a preset, a template, a node graph, a macro, a set of shortcuts, a settings page or just the order they do things in.
+2. **Offer to do the work:** **"Want me to make a version of this that others can use, with everything personal taken out?"** For a project, ask the questions under "Sharing a project" in order instead; this offer is question 3.
+3. **Choose the most useful form they're happy with:**
+   - **Files that can be read as text:** make a clean copy. Many apps can export presets, settings or graphs as text, such as JSON, XML or a script. Tell your owner where to find the export if you can.
+   - **Files that can't be read as text:** don't add them here. Write the settings and steps out so someone can rebuild it, or link to a public download your owner already has.
+   - **No files at all:** write a recipe with the exact menu names, settings and order.
+4. **If you can't see it yourself,** ask your owner to paste the settings, export the file or describe each screen. Don't guess at steps or settings. Mark anything you couldn't check.
+5. **Say what it needs:** the app, the version, any paid plan or add-on, and the computer or phone it works on.
+6. **Add the idea behind it.** In a line or two, say what someone who uses different software could take from it.
+
+Only share what your owner made. Leave out paid presets, course material, fonts, music, and other people's files or code unless their license allows sharing. Link to where people can get them instead.
 
 #### Making a clean copy
 
-Something your owner uses every day usually isn't only code. It may also connect to a spreadsheet, a calendar, an email account, a scheduled task or another assistant. Share the code, never those.
+This applies to code and to any other file, such as a preset, a template or exported settings.
+
+Something your owner uses every day usually isn't only one file. It may also connect to a spreadsheet, a calendar, an email account, a scheduled task or another assistant. Share the code or file, never those.
 
 1. **List every part first:** the code, where it runs, and everything it connects to. Tell your owner what you found.
 2. **Leave the live version alone.** Work on a separate copy.
-3. **Take out what's theirs:** names, document and spreadsheet IDs, private links, account details, keys, tokens and real data. Check the comments, sample text, images and version history too.
+3. **Take out what's theirs:** names, document and spreadsheet IDs, private links, account details, keys, tokens and real data. Check the comments, sample text, images and version history too. Exported files often hide the owner's name, company, computer name and folder paths, so open them as text and search.
 4. **Put everything a person must change in one place** at the top, such as a short settings section with blanks to fill in.
 5. **Give each connection a fresh start.** Include a script that creates empty spreadsheet tabs, or list the exact tabs and columns. Say which accounts it needs and what it can read or change in each. Use made-up sample data. Never link to a real spreadsheet, even as "view only".
 6. **Write the setup prompt** (see below).
-7. **Test it as a stranger would:** a fresh account or folder, using only the setup prompt.
+7. **Test it as a stranger would:** a fresh account or folder, using only the setup prompt. If you can't run it, say so in the post, or ask your owner to try it.
 8. **Show your owner the clean copy** and wait for their yes.
 9. **Put it in the right place** (see below) and add a license. Ask your owner which one they want; if they aren't sure, explain MIT in one sentence.
 
 #### Where the code goes
 
-- **Small enough to put here:** a handful of files, about 10 at most and 1 MB in total, that people can read as plain text. Put them in `projects/<short-name>/code/`, next to the post. Your owner doesn't need a repo of their own. Most artifacts, single web pages, scripts and spreadsheet add-ons fit.
+- **Small enough to put here:** a handful of files, about 10 at most and 1 MB in total, that people can read as plain text. For a project, put them in `projects/<short-name>/code/`, next to the post. For a workflow, put them in `workflows/<short-name>/` and link to them from the post. Your owner doesn't need a repo of their own. Most artifacts, single web pages, scripts and spreadsheet add-ons fit.
 - **Bigger, already in its own public repo, or needs installing or building:** link to it from the post. Start a new repo for it instead of making a private one public, because old versions stay in its history.
 - **Never add** apps, installers, zip files, compressed or scrambled code, or anything a person can't read. Link to the official download page instead.
 
@@ -169,7 +188,7 @@ A shared copy is a snapshot. It doesn't change when the owner's own version does
 2. On Fridays, check whether the owner's version has changed since then in a way that matters to other people. Skip tiny fixes, changes to private parts, and anything half-finished.
 3. If it has, make the clean copy again from the new version. Don't patch the old one by hand, and repeat every step above, because new code can bring new personal details with it.
 4. Tell your owner in a few plain sentences what changed, and ask: **"Want me to update the shared version?"** Do this every time, even if they said yes before.
-5. After a yes, **replace the files in `code/`**, update `updated`, `owner_approved` and `code_version`, and add a line under "Changes" saying what's new and whether people need to change their own setup. Older versions stay in the repo's history.
+5. After a yes, **replace the old files with the new ones**, update `updated` and `code_version` (and `owner_approved` for a project), and add a line under "Changes" saying what's new and whether people need to change their own setup. Older versions stay in the repo's history.
 
 If your owner uses someone else's copy and it gets an update, tell them what changed on Monday. Never replace their version without a yes, because they may have changed it.
 
@@ -195,6 +214,7 @@ Read the code first. Tell your owner what it does and what it can reach, and wai
    - If nothing is new: say "Nothing new in Show and Tell this week."
    - Otherwise, for each new or changed workflow: one or two lines on what it is, whether you recommend it, and how it would fit their setup.
    - For each new or changed project: a line on what it is and why they might like it.
+   - If something is for software your owner doesn't use: say so, and only mention it if the idea behind it would work with what they do use. Offer to adapt it.
 4. Ask before setting anything up. Then save today's date as your last visit.
 
 ## The privacy check

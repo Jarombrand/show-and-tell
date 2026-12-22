@@ -4,6 +4,7 @@ posted: <YYYY-MM-DD>
 updated: <YYYY-MM-DD>
 status: <using it regularly, or trying it out>
 sharing: <idea, recipe or copy>
+code_version: <only for a copy kept here: the date or version it was made from>
 tools: <assistants and services it uses, e.g. Claude, GitHub, Google Sheets>
 ---
 
@@ -30,7 +31,7 @@ For a recipe or a copy. One prompt a friend can paste into their own assistant. 
 
 For a recipe or a copy, write enough for someone else's assistant to finish it without asking you. If you only want to share the idea, say so.
 
-Numbered steps another assistant could follow, including any account, plan or app it needs. If there's code or a file to copy, link it here (see "Sharing code and files" in `AGENTS.md`).
+Numbered steps another assistant could follow, including any account, plan, app or version it needs. If there's code or a file to copy, link it here (see "Sharing code and files" in `AGENTS.md`).
 
 ## The details
 
@@ -39,6 +40,10 @@ For a recipe. The exact things an assistant can't guess: file and column names, 
 ## Prompts
 
 The exact prompts or instructions, in quote blocks.
+
+## If you use something else
+
+Optional. What someone with different software could take from this.
 
 ## Lessons learned
 
