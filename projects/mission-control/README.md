@@ -61,10 +61,10 @@ To build something like it, start with [One dashboard that all your AIs feed](..
 
 ## Get it
 
-- **Code:** [`code/`](code/README.md) in this folder. It's a clean starter copy with none of my data in it.
+- **Code:** the [`code/`](code) folder. It's a clean starter copy with none of my data in it.
 - **License:** MIT, so you can use it, change it and share it.
 - **Use it your way:** set it up just like mine, have your AI tailor it to you, or use it as inspiration and build your own. If you don't use Claude Code, for example, leave out the sessions view.
-- **Install:** follow the [setup guide](code/README.md), or paste the prompt below into Claude.
+- **Install:** paste the prompt below into Claude, or follow the [setup guide](code/SETUP.md) yourself.
 
 A few things in my own version aren't in the copy: my money and family sections, and the part that will connect to my computer. The copy passed tests with made-up data, but nobody has set it up from scratch yet. If you're the first, tell me how it goes.
 
@@ -76,20 +76,20 @@ A few things in my own version aren't in the copy: my money and family sections,
 | Google Calendar | shows your week and adds events | reads your events and creates new ones | optional |
 | Claude Code scheduled tasks | lets the Send button start Claude right away | starts the one task you choose | optional |
 
-The connectors may be able to reach more of your account than the page uses. It also loads its fonts from Google.
+The connectors may be able to reach more of your account than the page uses. The page sends nothing back to me. It loads its fonts from Google.
 
 ## Set it up with your AI
 
 Paste this into Claude:
 
 ```text
-Read https://github.com/Jarombrand/show-and-tell/tree/main/projects/mission-control/code, starting with its README.md. If you can't open the files, ask me to download them for you.
+Read https://github.com/Jarombrand/show-and-tell/blob/main/projects/mission-control/README.md, then SETUP.md and the other files in its code folder. If you can't open the files, ask me to download them for you.
 
 Tell me in plain words what it does and what it could read or change. Then ask if I want it as is, tailored to me, or only as inspiration for my own version, and tell me which you'd pick. If I choose tailored, go through each part, suggest what to remove, change or add based on what I use, and let me decide on each one.
 
 After that, ask me, one question at a time: which Google account to use, whether I want the calendar, which assistants I use, and whether I want to track one person's requests separately.
 
-Tell me everything you'll create and wait for my yes. If I'm using the code, follow the steps in the README one at a time, checking each before the next. Finish with the sample data, and help me delete it afterwards.
+Tell me everything you'll create and wait for my yes. If I'm using the code, follow the steps in SETUP.md one at a time, checking each before the next. Finish with the sample data, and help me delete it afterwards.
 ```
 
 ## Feedback welcome?
@@ -101,3 +101,4 @@ Yes, especially ideas for keeping it calm as more gets added.
 - 2026-12-22: First posted.
 - 2026-12-22: Explained how it opens like an app on an iPhone.
 - 2026-12-22: Added a clean starter copy of the code, with a setup guide.
+- 2026-12-22: Moved the setup steps into their own guide, so nothing is written twice.

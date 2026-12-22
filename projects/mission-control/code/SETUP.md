@@ -1,27 +1,11 @@
 # Mission Control: set up your own
 
-A one-page dashboard for your tasks, assistant suggestions, lists, calendar and scanned papers. It keeps its data in a Google Sheet that you own.
+This guide covers the setup steps only. The [main page](../README.md) explains what Mission Control is, what it connects to and its license, and has the prompt to paste into Claude. Start there.
 
 ## What's in this folder
 
 - `index.html`: the page. Your settings are in the block marked YOUR SETTINGS.
 - `setup.gs`: a script that makes the empty tabs in your Google Sheet, plus made-up samples if you want them.
-- `LICENSE`: MIT. You can use it, change it and share it.
-
-## What you need
-
-- Claude, with artifacts that can use connectors
-- the Google Sheets connector, to read and update the one Sheet you choose
-- the Google Calendar connector, to show your events and add new ones (optional)
-- Claude Code scheduled tasks, only if you want the Send button to start Claude right away (optional)
-
-The page sends nothing to the person who shared it. It loads its fonts from Google.
-
-## Set it up with your AI
-
-Paste this into Claude:
-
-> Read https://github.com/Jarombrand/show-and-tell/tree/main/projects/mission-control/code, starting with its README.md. If you can't open the files, ask me to download them for you. Tell me in plain words what it does and what it could read or change. Then ask if I want it as is, tailored to me, or only as inspiration for my own version, and tell me which you'd pick. If I choose tailored, go through each part, suggest what to remove, change or add based on what I use, and let me decide on each one. After that, ask me, one question at a time: which Google account to use, whether I want the calendar, which assistants I use, and whether I want to track one person's requests separately. Tell me everything you'll create and wait for my yes. If I'm using the code, do the steps below, one at a time, checking each before the next. Finish with the sample data, and help me delete it afterwards.
 
 ## Making it fit you
 
@@ -52,7 +36,7 @@ For your AI: remove a part's tab, view, dashboard card, settings and connection 
    - Google Calendar: `list_calendars`, `list_events`, `create_event`
    - Claude Code Remote: `fire_trigger`, only if you use `startsNow`
 7. Open it, tick off "Water the plants" and check that the row in your Sheet now says `done`.
-8. On an iPhone, open the page in Safari, tap Share, then Add to Home Screen.
+8. To open it like an app on an iPhone, follow [these steps](../README.md#how-it-feels-like-an-app).
 9. Delete the rows whose key starts with `sample-`.
 
 ## How your assistants add things

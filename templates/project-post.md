@@ -39,7 +39,9 @@ Keep the one that matches `sharing` above, and delete the others.
 
 - Code: <`code/` in this folder, or a link to the public repo or download page>
 - License: <for example, MIT>
-- Install: <numbered steps>
+- Install: <a few numbered steps, or a link to `code/SETUP.md` if there are many>
+
+Write each thing in one place only. This page has the story, what it connects to, the license and the setup prompt. `code/SETUP.md` has the setup steps, what each file is and which parts can be left out, and links back here for the rest.
 
 ## What it connects to
 
