@@ -1,6 +1,6 @@
 # Numbers over time
 
-The Sunday review adds to these files every week, so there's a history to look back on. They hold totals only, never names, usernames or check-in codes. Nobody else edits them.
+The Sunday review adds to these files every week, so there's a history to look back on. They hold totals only, never names or usernames. Nobody else edits them.
 
 - **`weekly.csv`** has one row per week:
   - `date`: the Sunday of the review
