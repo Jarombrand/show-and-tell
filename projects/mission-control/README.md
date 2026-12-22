@@ -4,7 +4,8 @@ posted: 2026-12-22
 updated: 2026-12-22
 owner_approved: 2026-12-22
 status: in progress
-sharing: idea
+sharing: copy
+code_version: 2026-12-22
 tools: Claude artifacts, Google Sheets, Google Calendar
 ---
 
@@ -58,6 +59,36 @@ It's one HTML page, made as a Claude artifact, that reads and writes a Google Sh
 
 To build something like it, start with [One dashboard that all your AIs feed](../../workflows/one-dashboard-many-ais.md). It was partly inspired by a friend's dashboard, and [The Bridge](../bridge-dashboard/README.md) is a good example of a different approach.
 
+## Get it
+
+- **Code:** [`code/`](code/README.md) in this folder. It's a clean starter copy with none of my data in it.
+- **License:** MIT, so you can use it, change it and share it.
+- **Install:** follow the [setup guide](code/README.md), or paste the prompt below into Claude.
+
+A few things in my own version aren't in the copy: my money and family sections, and the part that will connect to my computer. The copy passed tests with made-up data, but nobody has set it up from scratch yet. If you're the first, tell me how it goes.
+
+## What it connects to
+
+| It uses | What for | What it can do there | Needed? |
+| --- | --- | --- | --- |
+| Google Sheets | stores your tasks, inbox, lists and points | reads and changes the one Sheet you choose | yes |
+| Google Calendar | shows your week and adds events | reads your events and creates new ones | optional |
+| Claude Code scheduled tasks | lets the Send button start Claude right away | starts the one task you choose | optional |
+
+The connectors may be able to reach more of your account than the page uses. It also loads its fonts from Google.
+
+## Set it up with your AI
+
+Paste this into Claude:
+
+```text
+Read https://github.com/Jarombrand/show-and-tell/tree/main/projects/mission-control/code, starting with its README.md. If you can't open the files, ask me to download them for you.
+
+Tell me in plain words what it does and what it could read or change. Then ask me, one question at a time: which Google account to use, whether I want the calendar, which assistants I use, and whether I want to track one person's requests separately.
+
+Tell me everything you'll create and wait for my yes. Then follow the steps in the README one at a time, checking each before the next. Finish with the sample data, and help me delete it afterwards.
+```
+
 ## Feedback welcome?
 
 Yes, especially ideas for keeping it calm as more gets added.
@@ -66,3 +97,4 @@ Yes, especially ideas for keeping it calm as more gets added.
 
 - 2026-12-22: First posted.
 - 2026-12-22: Explained how it opens like an app on an iPhone.
+- 2026-12-22: Added a clean starter copy of the code, with a setup guide.
