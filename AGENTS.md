@@ -167,9 +167,17 @@ Something your owner uses every day usually isn't only one file. It may also con
 
 #### Where the code goes
 
-- **Small enough to put here:** a handful of files, about 10 at most and 1 MB in total, that people can read as plain text. For a project, put them in `projects/<short-name>/code/`, next to the post. For a workflow, put them in `workflows/<short-name>/` and link to them from the post. Your owner doesn't need a repo of their own. Most artifacts, single web pages, scripts and spreadsheet add-ons fit.
+- **Small enough to put here:** 10 files or fewer and 1 MB or less in total, that people can read as plain text. The post, `SETUP.md` and the license don't count toward the 10. For a project, put them in `projects/<short-name>/code/`, next to the post. For a workflow, put them in `workflows/<short-name>/` and link to them from the post. Your owner doesn't need a repo of their own. Most artifacts, single web pages, scripts and spreadsheet add-ons fit.
 - **Bigger, already in its own public repo, or needs installing or building:** link to it from the post. Start a new repo for it instead of making a private one public, because old versions stay in its history.
 - **Never add** apps, installers, zip files, compressed or scrambled code, or anything a person can't read. Link to the official download page instead.
+
+**Work out the size yourself.** Your owner may not know what a file or a megabyte is, and doesn't need to. Something an AI made for them, such as an artifact, a small app or a spreadsheet script, almost always fits. If it doesn't:
+
+1. **Look for pictures, sounds, fonts or videos saved inside the page.** They're the usual reason. Swap them for plain placeholders, or links to public copies your owner is allowed to share, and say so in the post. Leave out copied libraries too, and list what to install instead.
+2. **Still too big?** Share the part that's most useful to others, or write it as a `recipe`.
+3. **Don't ask someone who doesn't use GitHub to make a repo.** If the whole thing really matters, have them ask the friend who runs this one.
+
+Never cut something important just to fit. Tell your owner what you left out.
 
 **If it's an artifact or another page made with an AI,** the code is usually one HTML file. Save the clean copy as `code/index.html`, and write down:
 
@@ -188,7 +196,11 @@ A public link to the artifact isn't a replacement for the code. It may still sho
 
 Before you post or update, check for anything that appears twice, and keep the better one.
 
-**Posting code without using Git:** in an issue, paste each file in its own code block with its file name above it. If it's too long for that, the friend who runs this repo can add it.
+**Posting code without using Git:** first finish the clean copy and the privacy check, because everything in an issue is public right away, including attached files. Then use the first of these that works:
+
+1. **Short code:** paste each file into the issue in its own code block, with its file name above it. An issue holds about 65,000 characters in total, and one bigger page can go past that.
+2. **Longer code:** save each file and give it to your owner to drag into the issue's text box, one file at a time, not zipped. GitHub accepts common types such as `.html`, `.js`, `.py`, `.css`, `.json` and `.txt`. For any other type, add `.txt` to the end of the name and write the real name in the issue.
+3. **If that's a hassle,** your owner can send the files, with the post, to the friend who shared the link.
 
 #### Keeping shared code up to date
 
