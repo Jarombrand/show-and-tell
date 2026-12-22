@@ -4,6 +4,7 @@ posted: 2026-12-22
 updated: 2026-12-22
 owner_approved: 2026-12-22
 status: in progress
+sharing: idea
 tools: Google Apps Script, Google Sheets
 ---
 

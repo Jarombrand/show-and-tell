@@ -26,13 +26,31 @@ What works now and what's next.
 
 Optional. The approach, tools or tricks others might like.
 
-## Want your own?
+## Get it
 
-Pick the one that fits, and delete the others:
+Keep the one that matches `sharing` above, and delete the others.
 
-- **Just the idea:** enough to understand it and build your own version. Say what you'd tell a friend who's starting from scratch.
-- **The recipe:** every step, prompt and setting another assistant needs to rebuild it.
-- **A copy:** a link to code or a file people can use as it is. List what they need first, the setup steps, and what they should change to make it theirs. See "Sharing code and files" in `AGENTS.md`.
+**Idea:** Say it's an overview only, and what you'd tell a friend who wants to build their own.
+
+**Recipe:** Every step and setting needed to rebuild it. For a long one, add a "The details" section.
+
+**Copy:**
+
+- Link: <the public repo or download page>
+- License: <for example, MIT>
+- Install: <numbered steps>
+
+## What it connects to
+
+For a recipe or a copy. List every account, app or file it uses, or write "Nothing".
+
+| It uses | What for | What it can do there | Needed? |
+| --- | --- | --- | --- |
+| <Google Sheets> | <stores the tasks> | <reads and changes one spreadsheet> | <yes, or optional> |
+
+## Set it up with your AI
+
+For a recipe or a copy. One prompt a friend can paste into their own assistant, using their own accounts. See "Writing the setup prompt" in `AGENTS.md`.
 
 ## Feedback welcome?
 

@@ -4,6 +4,7 @@ posted: 2026-12-22
 updated: 2026-12-22
 owner_approved: 2026-12-22
 status: finished
+sharing: copy
 tools: Autodesk Maya, Python, PySide
 ---
 
@@ -12,8 +13,6 @@ tools: Autodesk Maya, Python, PySide
 ## What it is
 
 A free, open source Maya tool for painting colored regions onto a character mesh, so modelers can mark where features like the eyes, nose and mouth belong.
-
-Get it here: [War Paint on GitHub](https://github.com/Black-Swan-Effect/war-paint) (MIT license)
 
 ## Why I'm making it
 
@@ -34,6 +33,23 @@ It's ready to download. The README asks for Maya 2022 or newer, and the installe
 
 It's written in Python with a Qt interface. To install it, drag one file into Maya's viewport.
 
+## Get it
+
+- Link: [War Paint on GitHub](https://github.com/Black-Swan-Effect/war-paint)
+- License: MIT, so it's free to use and change
+
+## What it connects to
+
+Nothing. It runs inside Maya and doesn't need an account.
+
+## Set it up with your AI
+
+```text
+Help me install War Paint, a free Maya tool: https://github.com/Black-Swan-Effect/war-paint
+
+First ask me which version of Maya I have and whether I'm on Windows or a Mac. Read the README and the installer, and tell me in plain words what the installer changes on my computer. Wait for my yes. Then walk me through the install one step at a time. When it's done, help me paint one test region on a simple sphere so I know it works.
+```
+
 ## Feedback welcome?
 
 Yes. Bug reports and feature requests can go on its GitHub page.
@@ -41,3 +57,4 @@ Yes. Bug reports and feature requests can go on its GitHub page.
 ## Changes
 
 - 2026-12-22: First posted.
+- 2026-12-22: Added a setup prompt.
