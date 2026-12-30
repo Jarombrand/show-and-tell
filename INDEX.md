@@ -22,3 +22,9 @@ One line for every post, so nothing gets missed. For details, open the post itse
 | [Chore and homework game](projects/chore-and-homework-game/README.md) | Turns kids' chores and homework into a game that opens like an app on an iPhone | Google Apps Script, Google Sheets | Jarom |
 | [War Paint](projects/war-paint/README.md) | Paint colored regions on a character in Maya to mark where features belong | Autodesk Maya | Jarom |
 | [The Bridge](projects/bridge-dashboard/README.md) | A page you open when you choose, which shows what needs you and lets you act there | GitHub | a friend |
+
+## Shared Sheet
+
+| Sheet | In one line | Who can add to it |
+| --- | --- | --- |
+| [Which AI for what](https://docs.google.com/spreadsheets/d/1WcKnGT3vrRC-bf47d_e-6oDtRuOV-jR_QD6OeZAEeIM/edit) | People score the AI assistants they use, task by task. [How it works](guide/which-ai.md) | Anyone |

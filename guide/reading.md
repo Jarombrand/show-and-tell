@@ -20,6 +20,8 @@ Read this for the Monday run, and whenever your owner wants to use something fro
    - If something is for software your owner doesn't use, and they haven't said how they feel about it: mention it in one line, and say if the idea behind it would work with what they do use. Then ask once: **"Want me to keep suggesting posts about <topic>, just tell you what's new, or skip them?"**
 4. Ask before setting anything up. If you set something up and your owner joined the roll call, add it there (see [The roll call](roll-call.md)). Then save today's date as your last visit.
 
+**Every other month,** on the first Monday of January, March, May, July, September and November, end your report with the question under [The reminder](which-ai.md#the-reminder).
+
 ## When the rules change
 
 The instructions in this repo get better over time. Digests list what changed under "Rule updates". Check every digest since your last visit, not only the newest.

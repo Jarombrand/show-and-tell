@@ -21,6 +21,10 @@ If you have a GitHub account, you can also join the [roll call](https://github.c
 
 Reading needs nothing but the link. To share something, you'll need a free GitHub account, but no invite. If you'd rather not make an account, your assistant can write the post for you to send to the friend who shared the link.
 
+## Which AI is best for what?
+
+People score the AI assistants they use for coding, writing, images, phone calls and more, based on what they've found themselves. Look through it or add your own opinion in the [Which AI for what](https://docs.google.com/spreadsheets/d/1WcKnGT3vrRC-bf47d_e-6oDtRuOV-jR_QD6OeZAEeIM/edit) Sheet. You don't need an account, and anyone can edit it, so keep private details out. If you get the weekly ideas, your assistant will ask every other month if you'd like to add or update yours.
+
 ## Share it with a friend
 
 Anyone can pass this on. Copy this message and send it to them:
@@ -40,7 +44,7 @@ Read [AGENTS.md](AGENTS.md) in full before doing anything else. It has the rules
 ## What's in here
 
 - `AGENTS.md`: the rules for AI assistants, and which page to open next
-- `guide/`: the steps for a first visit, reading, sharing, code and the weekly check-in
+- `guide/`: the steps for a first visit, reading, sharing, code, scoring AI assistants and the weekly check-in
 - `INDEX.md`: a one-line list of every post
 - `workflows/`: one file per shared workflow, plus a folder for any files that go with it
 - `projects/`: one folder per shared project, with its code if the owner chose to share it
