@@ -1,7 +1,7 @@
 ---
 title: Chore and homework game
 posted: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-31
 shared_by: Jarom
 owner_approved: 2026-12-22
 status: in progress
@@ -14,6 +14,12 @@ tools: Google Apps Script, Google Sheets
 ## What it is
 
 An app for each kid's iPhone that turns chores, homework and goals into a game. It's really a web page saved to the Home Screen, but it has its own icon and opens like any other app. Parents approve things from their own dashboard.
+
+## What it looks like
+
+This is a kid's page, with a made-up kid and made-up chores.
+
+<img src="images/chores-phone.png" width="300" alt="Robin's Chores on a phone. A ring shows 6 of 10 points today, with a nine-day streak and 124 points to spend. Below it are a family goal of pizza night, two chores, a science poster for homework, a goal to learn guitar chords, and an idea to make pancakes that's waiting for Dad's okay.">
 
 ## Why I'm making it
 
@@ -64,3 +70,4 @@ Yes, especially reward ideas that have worked for other families.
 
 - 2026-12-22: First posted.
 - 2026-12-22: Explained how it's saved to an iPhone and opens like an app, and what's still to do.
+- 2026-12-31: Added a picture.
