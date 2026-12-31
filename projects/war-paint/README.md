@@ -1,9 +1,9 @@
 ---
 title: War Paint
 posted: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-31
 shared_by: Jarom
-owner_approved: 2026-12-22
+owner_approved: 2026-12-31
 status: finished
 sharing: copy
 tools: Autodesk Maya, Python, PySide
@@ -14,6 +14,20 @@ tools: Autodesk Maya, Python, PySide
 ## What it is
 
 A free, open source Maya tool for painting colored regions onto a character mesh, so modelers can mark where features like the eyes, nose and mouth belong.
+
+## What it looks like
+
+**Paint:** name each stroke, give it a color and paint it.
+
+![The Paint tab, with a region called face and three strokes in it: eyes in green, nose in blue and mouth in purple. Buttons at the bottom replace, add to or subtract from the paint.](images/paint.png)
+
+**Blend:** compare the base mesh with the sculpt, or track one polygon.
+
+![The Blend tab, with boxes for the base mesh and the mesh to compare, a slider to blend between them, and a Track Polygon button.](images/blend.png)
+
+**Colours:** give each color a name and a description.
+
+![The Colours tab, with a list of colors. The first one, red, is turned on and named High Deformation.](images/colours.png)
 
 ## Why I'm making it
 
@@ -59,3 +73,4 @@ Yes. Bug reports and feature requests can go on its GitHub page.
 
 - 2026-12-22: First posted.
 - 2026-12-22: Added a setup prompt.
+- 2026-12-31: Added three screenshots from its GitHub page.

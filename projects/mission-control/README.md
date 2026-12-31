@@ -1,9 +1,9 @@
 ---
 title: Mission Control
 posted: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-31
 shared_by: Jarom
-owner_approved: 2026-12-22
+owner_approved: 2026-12-31
 status: in progress
 sharing: copy
 code_version: 2026-12-22
@@ -15,6 +15,14 @@ tools: Claude artifacts, Google Sheets, Google Calendar
 ## What it is
 
 A personal dashboard that lives on my iPhone like a regular app. It shows what needs attention across several AI assistants, a to-do list and a calendar. Finishing tasks earns points.
+
+## What it looks like
+
+All the tasks here are made up.
+
+<img src="images/dashboard-phone.png" width="300" alt="The dashboard on a phone. At the top, 2 tasks are due today and 1 is waiting. Below that, a gold ring shows 12 points and the day is won, then boxes count inbox items, scans, lists and sessions.">
+
+![The task list on a computer. Three things need you today, then a weekly boss task worth triple points, then seven tasks that each show which assistant they came from, their points, how long they take and when they're due.](images/task-list.png)
 
 ## Why I'm making it
 
@@ -103,3 +111,4 @@ Yes, especially ideas for keeping it calm as more gets added.
 - 2026-12-22: Explained how it opens like an app on an iPhone.
 - 2026-12-22: Added a clean starter copy of the code, with a setup guide.
 - 2026-12-22: Moved the setup steps into their own guide, so nothing is written twice.
+- 2026-12-31: Added two screenshots.
