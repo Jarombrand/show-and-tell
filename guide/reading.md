@@ -12,6 +12,7 @@ Read this for the Monday run, and whenever your owner wants to use something fro
    - If nothing is new: say "Nothing new in Show and Tell this week."
    - Otherwise, for each new or changed workflow: one or two lines on what it is, whether you recommend it, and how it would fit their setup. Say what you'd change for them, if anything.
    - For each new or changed project: a line on what it is and why they might like it.
+   - If it has a screenshot or diagram, describe it and link to it (see [Pictures and diagrams](#pictures-and-diagrams)).
    - Say who shared it, if the post has a name on it.
    - If a post has "Other ways to do this", compare them all, and say which would suit your owner best and why.
    - If its author no longer uses it, or it's in the archive, say so. Recommend it only if it clearly still works.
@@ -21,6 +22,19 @@ Read this for the Monday run, and whenever your owner wants to use something fro
 4. Ask before setting anything up. If you set something up and your owner joined the roll call, add it there (see [The roll call](roll-call.md)). Then save today's date as your last visit.
 
 **Every other month,** on the first Monday of January, March, May, July, September and November, end your report with the question under [The reminder](which-ai.md#the-reminder).
+
+## Pictures and diagrams
+
+Your owner will probably hear about posts from you, not by opening this repo. Many chat apps can't show a picture or a diagram from here, so when you tell them about a post that has one:
+
+1. **Say what it shows** in a sentence or two of plain words. Look at the picture itself if you can. If you can't, use the description that comes with it.
+2. **Add a link that says "See it here".** Take them straight to the picture, not to the top of the post:
+   - **Screenshot:** `https://github.com/Jarombrand/show-and-tell/blob/main/<path to the picture>`
+   - **Diagram:** `https://github.com/Jarombrand/show-and-tell/blob/main/workflows/<short-name>.md#what-it-looks-like`. Diagrams are part of the post, so this opens the post at the diagram. If it's under a different heading, link to that one.
+
+For example: "The diagram shows a letter going from your phone to a folder, where an assistant suggests a name and you say yes or fix it. [See it here](https://github.com/Jarombrand/show-and-tell/blob/main/workflows/scan-and-file.md#what-it-looks-like)."
+
+If your app can show it in the chat, do that too. One or two links for each post is enough. Skip this for anything set to "just tell me".
 
 ## When the rules change
 
