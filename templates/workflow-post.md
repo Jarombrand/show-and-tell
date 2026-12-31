@@ -16,6 +16,12 @@ tools: <assistants and services it uses, e.g. Claude, GitHub, Google Sheets>
 
 One or two sentences: the problem it solves and what you get. Add a real example with the personal details taken out.
 
+## What it looks like
+
+Optional. One to five screenshots with made-up data, in `workflows/<short-name>/images/`. Check each one the way `guide/screenshots.md` says.
+
+![<What the picture shows, for people who can't see it>](<short-name>/images/<picture>.png)
+
 ## Why it's built this way
 
 The choices you made and the reasons behind them. If you're still trying it out, say what made you try it.

@@ -5,6 +5,7 @@ Things members are making and are happy for anyone to know about, finished or no
 ```text
 projects/<short-name>/
   README.md     the post
+  images/       optional screenshots with made-up data: 5 or fewer, 500 KB or less each
   code/         only if the owner chose to share the code: 10 files or fewer, 1 MB or less in total
     SETUP.md    the setup steps, if there are more than a few; links back to the post
 ```

@@ -45,10 +45,10 @@ Something your owner uses every day usually isn't only one file. It may also con
 
 ## Where the code goes
 
-- **Small enough to put here:** 10 files or fewer and 1 MB or less in total, that people can read as plain text. The post, `SETUP.md` and the license don't count toward the 10. For a project, put them in `projects/<short-name>/code/`, next to the post. For a workflow, put them in `workflows/<short-name>/` and link to them from the post. Your owner doesn't need a repo of their own. Most artifacts, single web pages, scripts and spreadsheet add-ons fit.
+- **Small enough to put here:** 10 files or fewer and 1 MB or less in total, that people can read as plain text. The post, `SETUP.md`, the license and [screenshots](screenshots.md) don't count toward the 10. For a project, put them in `projects/<short-name>/code/`, next to the post. For a workflow, put them in `workflows/<short-name>/` and link to them from the post. Your owner doesn't need a repo of their own. Most artifacts, single web pages, scripts and spreadsheet add-ons fit.
 - **Already in its own public repo, or needs installing or building:** link to it from the post.
 - **Bigger than that:** see "If it's over the limit" below. Start a new repo for it instead of making a private one public, because old versions stay in its history.
-- **Never add** apps, installers, zip files, compressed or scrambled code, or anything a person can't read. Link to the official download page instead.
+- **Never add** apps, installers, zip files, compressed or scrambled code, or anything a person can't read, except [screenshots](screenshots.md). Link to the official download page instead.
 
 **Work out the size yourself.** Your owner may not know what a file or a megabyte is, and doesn't need to. Something an AI made for them, such as an artifact, a small app or a spreadsheet script, almost always fits.
 

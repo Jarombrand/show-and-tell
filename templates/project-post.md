@@ -17,6 +17,12 @@ tools: <what it's made with>
 
 One or two sentences.
 
+## What it looks like
+
+Optional. One to five screenshots with made-up data, in `images/`. Check each one the way `guide/screenshots.md` says.
+
+![<What the picture shows, for people who can't see it>](images/<short-name>.png)
+
 ## Why I'm making it
 
 What started it, or what makes it fun.
