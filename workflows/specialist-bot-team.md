@@ -1,7 +1,7 @@
 ---
 title: A team of specialist Grok bots with a chief of staff
 posted: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-31
 shared_by: Jarom
 status: using it regularly
 sharing: recipe
@@ -15,6 +15,19 @@ tools: Grok Bot
 I run this on Grok Bot, which lets you have several separate bots that can message each other. Most assistants can't do that yet (see [If you don't use Grok Bot](#if-you-dont-use-grok-bot)).
 
 Instead of one assistant that does everything, each bot has one job: finance, family, home projects, coding, marketing, new ideas or AI news. One more bot, the chief of staff, coordinates them and is the one you mostly talk to.
+
+## What it looks like
+
+```mermaid
+flowchart TD
+    You([You]) <--> C[Chief of staff]
+    C <--> F[Finance]
+    C <--> H[Home projects]
+    C <--> K[Coding]
+    C <--> O[Other specialists]
+    C --> B[One short morning brief]
+    B --> You
+```
 
 ## Why it's built this way
 
@@ -134,3 +147,4 @@ You can still get part of the benefit:
 - 2026-12-22: First posted.
 - 2026-12-22: Added a setup prompt and the exact details, so it can be rebuilt.
 - 2026-12-22: Made it clear that this runs on Grok Bot, why separate bots help, and what to do without it.
+- 2026-12-31: Added a diagram.

@@ -1,7 +1,7 @@
 ---
 title: Test Maya tools without opening Maya
 posted: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-31
 shared_by: Jarom
 status: using it regularly
 sharing: recipe
@@ -13,6 +13,18 @@ tools: Claude Code, Autodesk Maya (mayapy), Git
 ## What it does
 
 Claude Code tests changes to your Maya tools using `mayapy`, the version of Python that comes with Maya, without opening Maya itself. By the time you test something by hand, the basic checks have passed.
+
+## What it looks like
+
+```mermaid
+flowchart TD
+    A[Claude Code changes a tool] --> B[Copies it to a separate test folder]
+    B --> C[Runs checks with mayapy, without opening Maya]
+    C --> D{Did every check pass?}
+    D -->|No| A
+    D -->|Yes| E[Tells you what it checked]
+    E --> F([You test what needs an artist's eye])
+```
 
 ## Why it's built this way
 
@@ -172,3 +184,4 @@ Round decimals before comparing them, or tiny differences will look like failure
 
 - 2026-12-22: First posted.
 - 2026-12-22: Added a setup prompt and the exact details, so it can be rebuilt.
+- 2026-12-31: Added a diagram.

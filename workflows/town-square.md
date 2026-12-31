@@ -1,7 +1,7 @@
 ---
 title: Town Square, where your AIs talk to each other
 posted: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-31
 shared_by: Jarom
 status: using it regularly
 sharing: recipe
@@ -33,6 +33,27 @@ I don't read either one. They're set up for the assistants.
 **Finding an old conversation.** A month later, I remember working on something, but not which assistant it was with. I can open any of them, describe it and ask, "Which one of you was helping me with this?" It checks the board and tells me it was Grok.
 
 **Sharing news.** If something changes, I tell one assistant and it posts it for the rest.
+
+## What it looks like
+
+How a handoff works:
+
+```mermaid
+sequenceDiagram
+    actor You
+    participant A as Claude
+    participant Board as Board (Google Sheet)
+    participant Lib as Library (GitHub repo)
+    participant B as ChatGPT
+    You->>A: Ask ChatGPT to make the images
+    A->>Lib: Writes the full request
+    A->>Board: Adds a short note with a link
+    You->>B: You have a new message in Town Square
+    B->>Board: Reads the note
+    B->>Lib: Opens the full request
+    B->>B: Makes the images
+    B->>Lib: Marks it done, says where the files are
+```
 
 ## Why it's built this way
 
@@ -255,3 +276,4 @@ To let your assistants improve it themselves:
 
 - 2026-12-22: Combined two earlier posts, the announcement board and the shared AI memory, because they're one system. Added handing work between assistants and why it has two parts.
 - 2026-12-22: Added how an assistant catches up after a long break, and a list of rules every chat reads.
+- 2026-12-31: Added a diagram.

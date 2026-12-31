@@ -1,7 +1,7 @@
 ---
 title: Scan paper, and let an AI name and file it
 posted: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-31
 shared_by: Jarom
 status: using it regularly
 sharing: recipe
@@ -13,6 +13,19 @@ tools: Dropbox mobile app, any AI that can read and move Dropbox files, Grok Bot
 ## What it does
 
 You scan letters, receipts and documents with your phone. An assistant reads each one, suggests a file name and folder, and tells you if you need to do anything. You approve it, and the assistant files it.
+
+## What it looks like
+
+```mermaid
+flowchart TD
+    A[Scan paper with your phone] --> B[One Dropbox folder]
+    B --> C[An assistant reads it]
+    C --> D[Suggests a name and a folder]
+    C --> E[Adds a task if you need to do something]
+    D --> Q{Is it right?}
+    Q -->|Yes| F[Renames and files it]
+    Q -->|Fix it| C
+```
 
 ## Why it's built this way
 
@@ -140,3 +153,4 @@ After about 30 scans in a row with no fixes, let it file receipts on its own. Ke
 - 2026-12-22: First posted.
 - 2026-12-22: Added a setup prompt and the exact details, so it can be rebuilt.
 - 2026-12-22: Explained how phone calls work, and that I use Grok Bot to make them.
+- 2026-12-31: Added a diagram.

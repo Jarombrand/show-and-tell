@@ -18,7 +18,17 @@ One or two sentences: the problem it solves and what you get. Add a real example
 
 ## What it looks like
 
-Optional. One to five screenshots with made-up data, in `workflows/<short-name>/images/`. Check each one the way `guide/screenshots.md` says.
+Optional, but a small diagram helps if there are several steps or a handoff. Your assistant can draw it, and GitHub shows it as a picture. See `guide/screenshots.md`.
+
+```mermaid
+flowchart TD
+    A[<First step>] --> B[<Next step>]
+    B --> C{<A decision?>}
+    C -->|Yes| D[<What you get>]
+    C -->|No| B
+```
+
+You can also add up to five screenshots with made-up data, in `workflows/<short-name>/images/`.
 
 ![<What the picture shows, for people who can't see it>](<short-name>/images/<picture>.png)
 

@@ -1,7 +1,7 @@
 ---
 title: One dashboard that all your AIs feed
 posted: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-31
 shared_by: Jarom
 status: using it regularly
 sharing: recipe
@@ -21,6 +21,22 @@ It has three parts. Each works without the others, so take the ones you want:
 3. [Keep track of many Claude Code sessions](#part-3-keep-track-of-many-claude-code-sessions)
 
 For the page itself, see [Mission Control](../projects/mission-control/README.md).
+
+## What it looks like
+
+```mermaid
+flowchart TD
+    A[Claude] --> S[(One Google Sheet)]
+    B[ChatGPT] --> S
+    C[Grok] --> S
+    S --> P[One page on your phone]
+    P --> N[Needs you: deadlines and approvals]
+    P --> I[Ideas: a few a day from each]
+    I --> Q{Do you want it?}
+    Q -->|Yes| T[Joins your to-do list]
+    Q -->|No| X[It goes away]
+    T -.->|Tap to hand it off| S
+```
 
 ## Why it's built this way
 
@@ -183,3 +199,4 @@ On a Mac, use `python3`. The session also needs a Google Sheets connection to wr
 
 - 2026-12-22: First posted.
 - 2026-12-22: Added a setup prompt and the exact details, so it can be rebuilt.
+- 2026-12-31: Added a diagram.

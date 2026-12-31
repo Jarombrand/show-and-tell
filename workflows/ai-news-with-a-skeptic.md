@@ -1,7 +1,7 @@
 ---
 title: AI news, checked against your real projects
 posted: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-31
 shared_by: Jarom
 status: using it regularly
 sharing: recipe
@@ -13,6 +13,19 @@ tools: Grok Bot, Claude Code
 ## What it does
 
 A curator bot looks for new AI tools and techniques each week. Before suggesting any, it asks Claude Code to look at your actual projects and say whether each idea fits. You get a short list that has already been argued with.
+
+## What it looks like
+
+```mermaid
+flowchart TD
+    N[New AI tools this week] --> C[Curator bot picks some]
+    C --> S[Claude Code checks each one against your projects]
+    S --> Q{Does it fit?}
+    Q -->|Yes| L[Short list for you]
+    Q -->|No| D[Dropped]
+    L --> Y([You choose])
+    Y -->|Later| K[Long-term list]
+```
 
 ## Why it's built this way
 
@@ -106,3 +119,4 @@ Link: <the original source>
 
 - 2026-12-22: First posted.
 - 2026-12-22: Added a setup prompt and the exact details, so it can be rebuilt.
+- 2026-12-31: Added a diagram.

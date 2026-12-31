@@ -1,7 +1,7 @@
 ---
 title: One AI briefs another for artwork
 posted: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-31
 shared_by: Jarom
 status: using it regularly
 sharing: recipe
@@ -13,6 +13,19 @@ tools: Claude, ChatGPT, a shared Google Drive folder, GitHub
 ## What it does
 
 Claude builds the app and ChatGPT makes the pictures. Claude writes the art request, ChatGPT puts the finished files in a shared folder, and Claude adds them to the app and compares the result with the original concept.
+
+## What it looks like
+
+```mermaid
+flowchart TD
+    A[Concept picture] --> B[Claude writes the art request]
+    B --> C[ChatGPT makes the pictures]
+    C --> D[Shared folder]
+    D --> E[Claude adds them to the app]
+    E --> F{Does it match the concept?}
+    F -->|Not yet| B
+    F -->|Yes| G[Done]
+```
 
 ## Why it's built this way
 
@@ -121,3 +134,4 @@ If the assistants can't message each other, copy the request across yourself. It
 
 - 2026-12-22: First posted.
 - 2026-12-22: Added a setup prompt and the exact details, so it can be rebuilt.
+- 2026-12-31: Added a diagram.
